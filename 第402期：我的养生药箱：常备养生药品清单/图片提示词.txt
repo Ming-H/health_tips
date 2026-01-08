@@ -1,0 +1,35 @@
+# 第402期：家庭常备药箱 - AI图片生成提示词
+
+## 图片1：封面图 - 家庭药箱全景
+**提示词：**
+A well-organized white medical first aid box opened from top view, showing 6 layers of neatly arranged medications and medical supplies. Layer 1: Cold and fever medications (ibuprofen, acetaminophen, cold medicine packets). Layer 2: Digestive medications (diarrhea medicine, stomach medicine, digestive enzymes). Layer 3: Wound care supplies (iodine swabs, bandages in various sizes, Yunnan Baiyao spray). Layer 4: Pain relief creams and gels. Layer 5: Allergy and skin care medications (antihistamines, calamine lotion, antibiotic ointment). Layer 6: Emergency medical equipment (thermometer, blood pressure monitor, alcohol, cotton swabs, gauze, bandages, scissors, ice pack, masks, gloves, flashlight, emergency blanket). Each compartment clearly labeled with Chinese text. Clean white background, bright natural lighting, professional medical product photography style, high resolution, minimalist organization
+
+**中文提示词：**
+一个整理良好的白色医疗急救箱从顶部俯拍打开，展示6层整齐排列的药品和医疗用品。第一层：感冒退烧药品（布洛芬、对乙酰氨基酚、感冒药袋装）。第二层：消化系统药品（止泻药、胃药、消化酶）。第三层：伤口护理用品（碘伏棉签、各种尺寸的创可贴、云南白药喷雾）。第四层：止痛药膏和凝胶。第五层：过敏和皮肤护理药物（抗组胺药、炉甘石洗剂、抗生素软膏）。第六层：急救医疗设备（体温计、血压计、酒精、棉签、纱布、绷带、剪刀、冰袋、口罩、手套、手电筒、急救毯）。每个格子都有清晰的中文标签。干净的白色背景，明亮的自然光，专业医疗产品摄影风格，高分辨率，极简收纳
+
+---
+
+## 图片2：药品分类详情展示
+**提示词：**
+Detailed close-up shots of 6 medication categories in a home medicine cabinet. Category 1 - Cold & Fever: Arranged bottles and boxes of ibuprofen, acetaminophen, cough syrup. Category 2 - Digestive: Stomach medicine, antidiarrheal, digestive aids. Category 3 - Wound Care: Iodine solution, bandages, Yunnan Baiyao, burn cream. Category 4 - Pain Relief: Diclofenac gel, pain relief patches. Category 5 - Allergy & Skin: Antihistamine tablets, calamine lotion, antibiotic ointment, eczema cream. Category 6 - Emergency Supplies: Electronic thermometer, blood pressure monitor, alcohol pads, cotton balls, gauze rolls, medical tape, scissors, ice pack, face masks, medical gloves, flashlight, emergency blanket. Each category with clear Chinese label. Bright lighting, clean white background, product photography style, high detail, professional medical illustration style
+
+**中文提示词：**
+家庭药箱中6类药品的详细特写镜头。类别1 - 感冒退烧：排列整齐的布洛芬、对乙酰氨基酚、止咳糖浆瓶子和盒子。类别2 - 消化系统：胃药、止泻药、消化助剂。类别3 - 伤口护理：碘伏溶液、创可贴、云南白药、烫伤膏。类别4 - 止痛：双氯芬酸凝胶、止痛贴。类别5 - 过敏皮肤：抗组胺药片、炉甘石洗剂、抗生素软膏、湿疹膏。类别6 - 急救用品：电子体温计、血压计、酒精棉片、棉球、纱布卷、医用胶带、剪刀、冰袋、口罩、医用手套、手电筒、急救毯。每个类别都有清晰的中文标签。明亮灯光，干净白色背景，产品摄影风格，高细节，专业医疗插图风格
+
+---
+
+## 图片3：药箱使用场景图
+**提示词：**
+Lifestyle collage showing 4 scenes of using home medicine cabinet. Scene 1: Mother measuring child's temperature with electronic thermometer, caring atmosphere, bright bedroom. Scene 2: Adult applying iodine to small cut and covering with bandage, clean bathroom counter. Scene 3: Elderly person checking blood pressure with home monitor, peaceful living room. Scene 4: Family organizing and checking medicine cabinet expiration dates together, warm kitchen table setting. Soft warm lighting, authentic family moments, diverse age groups, modern Chinese home interior, natural light, candid photography style, emotional connection, health and wellness lifestyle, 4K quality
+
+**中文提示词：**
+生活方式拼贴画展示4个使用家庭药箱的场景。场景1：母亲用电子体温计给孩子测量体温，关怀氛围，明亮的卧室。场景2：成人在小伤口上涂抹碘伏并用创可贴覆盖，干净的浴室台面。场景3：老年人用家用监测器检查血压，安静的客厅。场景4：一家人一起整理和检查药箱保质期，温暖的餐桌场景。柔和温暖的灯光，真实的家庭时刻，不同年龄层，现代中式家居内饰，自然光，抓拍摄影风格，情感连接，健康生活方式，4K质量
+
+---
+
+## 图片4：药箱配置指南图表
+**提示词：**
+Infographic style guide for home medicine cabinet configuration. Top section: Four tiered recommendations for different households - Single Person (Basic: 100-150 RMB), Family of Three (Standard: 300-500 RMB), Multi-generation (Complete: 500-800 RMB), Elderly Household (Enhanced: 800-1200 RMB). Middle section: Medicine cabinet management principles shown as icons (Categorization: internal/external, adult/child, regular/backup; Regular checks: every 3 months, remove expired, restock; Storage: cool dry place, away from children; Usage: read instructions, follow dosage). Bottom section: Important warning signs (Prescription only, Check expiration dates, Separate child meds, Note allergies, Emergency numbers, Don't overstock, Seek medical help). Clean pastel background, modern infographic style, Chinese text labels, medical health theme, clear hierarchy, professional health education illustration
+
+**中文提示词：**
+家庭药箱配置指南的信息图表风格。顶部：四种家庭层次的推荐 - 单身独居（基础版：100-150元），三口之家（标准版：300-500元），三代同堂（完整版：500-800元），有老人家庭（增强版：800-1200元）。中间：药箱管理原则用图标展示（分类：内服/外用、成人/儿童、常备/备用；定期检查：每3个月、清理过期、补充库存；储存：阴凉干燥、儿童接触不到；使用：阅读说明书、按剂量服用）。底部：重要警告标志（处方药、检查保质期、儿童药分开、标注过敏史、紧急电话、不囤货、及时就医）。干净的柔和背景，现代信息图表风格，中文标签，医疗健康主题，清晰层级，专业健康教育插图

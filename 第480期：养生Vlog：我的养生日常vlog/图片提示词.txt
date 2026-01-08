@@ -1,0 +1,35 @@
+# 第480期：养生方法论 - AI图片生成提示词
+
+## 图片1：封面图 - 养生方法论5大支柱
+**提示词：**
+Conceptual illustration showing 5 pillars of wellness methodology as an elegant architectural structure. Central tower with 5 supporting pillars labeled in Chinese: 1. 认知养生 (Cognitive Wellness) - brain icon with lightbulb, 2. 时间养生 (Time Wellness) - clock/circular calendar icon, 3. 空间养生 (Space Wellness) - home/space icon, 4. 行动养生 (Action Wellness) - running shoe/action figure icon, 5. 工具养生 (Tool Wellness) - gear/tools icon. Pillars support a roof displaying "完整养生体系" (Complete Wellness System). Foundation shows "健康生活" (Healthy Life). Soft gradient background (lavender to pale blue), modern infographic style, clean lines, professional conceptual design, Chinese typography, architectural metaphor, 4K quality, educational illustration
+
+**中文提示词：**
+养生方法论5大支柱的概念插画，优雅的建筑结构。中央塔楼有5个支撑柱，中文标注：1.认知养生（大脑图标带灯泡），2.时间养生（时钟/圆形日历图标），3.空间养生（房屋/空间图标），4.行动养生（跑鞋/行动人物图标），5.工具养生（齿轮/工具图标）。支柱支撑屋顶显示"完整养生体系"。地基显示"健康生活"。柔和渐变背景（薰衣草到淡蓝色），现代信息图表风格，简洁线条，专业概念设计，中文排版，建筑隐喻，4K质量，教育插图
+
+---
+
+## 图片2：一日养生时间轴详解
+**提示词：**
+Detailed 24-hour wellness timeline infographic showing daily routine. Circular clock face divided into time blocks with color-coded activities: 6-7am (Morning Launch - pale yellow): Wake up, warm water, meditation, stretching, breakfast. 7-9am (Morning Golden - light green): Exercise, important work, wellness tea. 9-11am (Work - light blue): Work with breaks, eye rest, hydration. 11am-1pm (Lunch Break - orange): Healthy lunch, 20min nap, post-meal walk. 1-5pm (Afternoon - pink): Afternoon tea, movement, good mood. 5-7pm (Evening - purple): Post-work exercise, light dinner, relaxation. 7-9pm (Night - dark blue): Family time, light activity, rest prep. 9-11pm (Sleep Prep - lavender): Foot soak, skincare, no phone, reading/meditation. 11pm-6am (Sleep - dark purple): Quality sleep, body repair. Center shows "一日养生时间轴" (Daily Wellness Timeline). Modern circular infographic design, pastel color palette, Chinese labels, visual timeline, 4K quality
+
+**中文提示词：**
+详细的24小时养生时间轴信息图，展示日常作息。圆形钟面分成时间块，颜色编码活动：6-7点（晨间启动-淡黄色）：起床、温水、冥想、拉伸、早餐。7-9点（上午黄金期-浅绿色）：运动、重要工作、养生茶。9-11点（工作期-浅蓝色）：工作带休息、眼部放松、补充水分。11-13点（午休-橙色）：健康午餐、20分钟午休、饭后散步。13-17点（下午期-粉色）：下午茶、适当运动、保持心情愉快。17-19点（傍晚期-紫色）：下班运动、晚餐、放松。19-21点（晚间期-深蓝色）：陪伴家人、轻度活动、准备休息。21-23点（睡前准备-薰衣草色）：泡脚、护肤、放下手机、阅读/冥想。23-6点（睡眠-深紫色）：高质量睡眠、身体修复。中央显示"一日养生时间轴"。现代圆形信息图表设计，柔和色调，中文标签，视觉时间轴，4K质量
+
+---
+
+## 图片3：养生空间布局平面图
+**提示词：**
+Floor plan infographic showing wellness space layout for modern home. Layout divided into 5 zones with color coding and icons: Zone 1 Bedroom (睡眠空间 - soft purple): Bed, blackout curtains, aromatherapy diffuser, humidifier, plants, temp 18-22°C, humidity 50-60%. Zone 2 Living Room (活动空间 - light green): Yoga mat area, plants (5-10 pots), air purifier, comfortable sofa, natural light, good ventilation. Zone 3 Kitchen (饮食空间 - warm yellow): Wellness ingredients stock, cookware, small bowls, water dispenser. Zone 4 Bathroom (清洁空间 - light blue): Foot bath tub, clean and tidy, good ventilation, warm. Zone 5 Study/Work (专注空间 - light orange): Ergonomic chair, standing desk, humidifier, eye-protection lamp, plants. Each zone with furniture icons, dimensions, wellness features labels. Architectural floor plan style, clean lines, pastel colors, Chinese labels, modern minimalist design, 4K quality
+
+**中文提示词：**
+现代家居养生空间布局的平面图信息图。布局分成5个区域，颜色编码和图标：区域1卧室（睡眠空间-柔和紫色）：床、遮光窗帘、香薰机、加湿器、植物、温度18-22℃、湿度50-60%。区域2客厅（活动空间-浅绿色）：瑜伽垫区域、绿植（5-10盆）、空气净化器、舒适沙发、自然光线、通风良好。区域3厨房（饮食空间-暖黄色）：养生食材储备、养生厨具、小碗、饮水机。区域4卫生间（清洁空间-浅蓝色）：泡脚桶、干净整洁、通风良好、温暖。区域5书房/工作区（专注空间-浅橙色）：人体工学椅、升降桌、加湿器、护眼灯、绿植。每个区域都有家具图标、尺寸、养生功能标签。建筑平面图风格，简洁线条，柔和色彩，中文标签，现代极简设计，4K质量
+
+---
+
+## 图片4：PDCA养生循环系统
+**提示词：**
+Circular PDCA cycle diagram adapted for wellness methodology. Four quadrants in continuous cycle with arrows: 1. Plan (计划) - icon of checklist/target, text: 设定目标、制定计划、准备工具. 2. Do (执行) - icon of running person/action, text: 按计划执行、记录过程、调整应对. 3. Check (检查) - icon of magnifying glass/chart, text: 每周复盘、每月总结、检查数据、评估效果. 4. Act (改进) - icon of upward arrow/optimization, text: 调整计划、优化方法、持续改进. Center of circle shows "持续优化" (Continuous Optimization). Outer ring displays measurable indicators: 量化指标 (weight, body fat, sleep quality), 质化指标 (mood, skin, digestion), 体检指标 (blood test, organ function). Bottom shows formula: 养生 = 认知 × 时间 × 空间 × 行动 × 工具. Modern circular diagram design, pastel gradient colors (blue→green→yellow→orange), Chinese labels, professional process visualization, 4K quality
+
+**中文提示词：**
+适应养生方法论的圆形PDCA循环图。四个象限连续循环带箭头：1.Plan（计划）-检查清单/目标图标，文字：设定目标、制定计划、准备工具。2.Do（执行）-跑步人物/行动图标，文字：按计划执行、记录过程、调整应对。3.Check（检查）-放大镜/图表图标，文字：每周复盘、每月总结、检查数据、评估效果。4.Act（改进）-向上箭头/优化图标，文字：调整计划、优化方法、持续改进。圆圈中心显示"持续优化"。外环显示可衡量指标：量化指标（体重、体脂、睡眠质量）、质化指标（情绪、皮肤、消化）、体检指标（血液检查、器官功能）。底部显示公式：养生 = 认知 × 时间 × 空间 × 行动 × 工具。现代圆形图设计，柔和渐变色（蓝→绿→黄→橙），中文标签，专业流程可视化，4K质量

@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，完整的南瓜和切开的南瓜，南瓜表皮橙黄色，南瓜肉金黄色，木质背景，自然光照射，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, whole pumpkin and cut pumpkin, orange-yellow skin, golden yellow flesh, wood background, natural light, food photography style, 4K quality
+
+图片2：南瓜粥
+中文提示词：诱人的南瓜粥，白色瓷碗，粥品橙黄色，南瓜块软糯，有些许南瓜融在粥中，暖色调，勺子舀起展示质地，温馨氛围
+
+英文提示词：Appetizing pumpkin porridge, white porcelain bowl, orange-yellow porridge, soft pumpkin chunks, some pumpkin melted in porridge, warm tones, spoon lifting showing texture, cozy atmosphere
+
+图片3：蒸南瓜
+中文提示词：精致的蒸南瓜，白色盘子，南瓜块橙黄色，有些许热气，侧光照射，展示质感，餐厅级摆盘
+
+英文提示词：Exquisite steamed pumpkin, white plate, orange-yellow pumpkin chunks, some steam, side lighting showing texture, restaurant-grade plating
+
+图片4：5种南瓜吃法拼图
+中文提示词：信息图设计，5个圆形区域展示南瓜的5种吃法，左上南瓜粥（粥碗图标），右上蒸南瓜（蒸笼图标），中间南瓜排骨汤（汤锅图标），左下南瓜饼（饼图标），右下南瓜子（种子图标），橙黄色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat pumpkin, top-left pumpkin porridge (porridge bowl icon), top-right steamed pumpkin (steamer icon), center pumpkin rib soup (soup pot icon), bottom-left pumpkin cake (cake icon), bottom-right pumpkin seeds (seed icon), orange-yellow color scheme, flat design style

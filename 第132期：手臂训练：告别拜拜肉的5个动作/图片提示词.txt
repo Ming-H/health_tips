@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性做俯卧撑动作，穿着运动服，在瑜伽垫上，展示手臂线条和力量，充满力量感，专业健身摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing push-ups, wearing workout clothes, on yoga mat, showing arm lines and strength, full of power, professional fitness photography, 4K quality
+
+图片2：俯卧撑动作
+中文提示词：女性做标准俯卧撑，双手撑地，身体成一条直线，屈肘下蹲，手臂肌肉紧致，动作标准，侧面角度展示
+
+英文提示词：Woman doing standard push-ups, hands on ground, body in straight line, bending elbows, tight arm muscles, standard movement, side angle showing
+
+图片3：臂屈伸动作
+中文提示词：女性做臂屈伸，背对椅子，双手放在椅面上，双腿伸直，屈肘下蹲，展示手臂后侧肌肉紧致
+
+英文提示词：Woman doing triceps dips, back to chair, hands on chair seat, legs extended, bending elbows, showing tight back arm muscles
+
+图片4：5个手臂动作图解
+中文提示词：信息图设计，展示5个手臂训练动作，每个动作有简单的图示和说明，动作1俯卧撑（俯卧撑图标），动作2臂屈伸（臂屈伸图标），动作3手臂绕环（绕环图标），动作4哑铃推举（推举图标），动作5锤式弯举（弯举图标），紫色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 arm training movements, each movement with simple illustration and description, movement 1 push-ups (push-up icon), movement 2 triceps dips (dip icon), movement 3 arm circles (circle icon), movement 4 dumbbell press (press icon), movement 5 hammer curls (curl icon), purple color scheme, flat design style

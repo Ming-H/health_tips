@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性在安静的环境中做树式瑜伽，穿着瑜伽服，展示完美的平衡和优美的姿势，柔和的自然光，宁静的氛围，专业瑜伽摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing tree pose in quiet environment, wearing yoga clothes, showing perfect balance and beautiful pose, soft natural light, peaceful atmosphere, professional yoga photography, 4K quality
+
+图片2：树式动作
+中文提示词：女性做标准树式，站立，一脚脚心放在另一腿大腿内侧，双手合十放在胸前，保持平衡，展示优美的瑜伽姿势
+
+英文提示词：Woman doing standard tree pose, standing, one foot sole on inner thigh of other leg, hands together at chest, maintaining balance, showing beautiful yoga pose
+
+图片3：下犬式
+中文提示词：女性做下犬式，四肢着地，臀部向上抬起，身体成倒V形，手脚踩实地面，展示全身拉伸
+
+英文提示词：Woman doing downward-facing dog, hands and feet on ground, hips lifting up, body in inverted V shape, hands and feet pressing into ground, showing full body stretch
+
+图片4：5个瑜伽动作图解
+中文提示词：信息图设计，展示5个瑜伽基础动作，每个动作有简单的图示和说明，动作1山式（山形图标），动作2树式（树形图标），动作3猫牛式（猫牛图标），动作4下犬式（犬形图标），动作5婴儿式（婴儿图标），浅紫色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 basic yoga poses, each pose with simple illustration and description, pose 1 mountain pose (mountain icon), pose 2 tree pose (tree icon), pose 3 cat-cow (cat-cow icon), pose 4 downward dog (dog icon), pose 5 child's pose (baby icon), light purple color scheme, flat design style

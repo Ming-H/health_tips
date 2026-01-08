@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，新鲜的紫茄子，表皮光滑呈深紫色，有些许茄子蒂，白色背景，柔和光线，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, fresh purple eggplants, smooth deep purple skin, some with green stems, white background, soft light, food photography style, 4K quality
+
+图片2：蒜蓉茄子
+中文提示词：诱人的蒜蓉茄子，白色盘子，茄子条紫红色，蒜末金黄点缀，有些许生抽色泽，侧光照射，展示质感，餐厅级摆盘
+
+英文提示词：Appetizing garlic eggplant, white plate, purple-red eggplant strips, golden garlic chips, some soy sauce color, side lighting showing texture, restaurant-grade plating
+
+图片3：鱼香茄子
+中文提示词：精致的鱼香茄子，白色盘子，茄子条紫红色，肉末褐色，豆瓣酱红色点缀，色彩丰富，餐厅级摆盘，诱人色泽
+
+英文提示词：Exquisite fish-fragrant eggplant, white plate, purple-red eggplant strips, brown minced meat, red bean paste garnish, rich colors, restaurant-grade plating, appetizing appearance
+
+图片4：5种茄子吃法拼图
+中文提示词：信息图设计，5个圆形区域展示茄子的5种吃法，左上蒜蓉茄子（盘子图标），右上鱼香茄子（炒锅图标），中间茄子炒青椒（炒锅图标），左下肉末茄子（肉块图标），右下茄子盒子（盒子图标），紫红色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat eggplant, top-left garlic eggplant (plate icon), top-right fish-fragrant eggplant (stir-fry pan icon), center eggplant with green pepper (stir-fry pan icon), bottom-left eggplant with minced meat (meat chunk icon), bottom-right eggplant pockets (box icon), purple-red color scheme, flat design style

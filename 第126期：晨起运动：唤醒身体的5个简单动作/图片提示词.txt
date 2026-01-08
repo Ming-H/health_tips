@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性在卧室床上做晨起伸展运动，晨光透过窗户照射进来，温馨舒适，穿着舒适的家居服，动作优雅自然，柔和的暖色调，生活方式摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing morning stretching exercises in bed, morning light through window, cozy and comfortable, wearing comfortable loungewear, graceful natural movements, soft warm tones, lifestyle photography, 4K quality
+
+图片2：床上伸展动作
+中文提示词：女性在床上做全身伸展动作，双臂向上伸直，脚尖向下绷直，身体拉长，晨光照射，舒适惬意，特写镜头展示动作细节
+
+英文提示词：Woman doing full body stretch on bed, arms stretching up, toes pointing down, body elongated, morning light, comfortable and cozy, close-up showing movement details
+
+图片3：猫牛式伸展
+中文提示词：女性在瑜伽垫上做猫牛式伸展，跪姿，双手撑地，展示塌腰和拱背两个动作，穿着运动服，专业瑜伽姿势，清晰的动作示范
+
+英文提示词：Woman doing cat-cow stretch on yoga mat, kneeling, hands on ground, showing both arched back and cow pose, wearing workout clothes, professional yoga pose, clear movement demonstration
+
+图片4：5个晨起动作图解
+中文提示词：信息图设计，展示5个晨起黄金动作，每个动作有简单的图示和说明，动作1床上伸展（人物图标），动作2猫牛式（猫牛图标），动作3仰卧抬腿（腿部图标），动作4靠墙提踵（脚踝图标），动作5深呼吸扩胸（肺部图标），清新配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 morning golden movements, each movement with simple illustration and description, movement 1 bed stretch (person icon), movement 2 cat-cow (cat icon), movement 3 leg raises (leg icon), movement 4 wall calf raises (ankle icon), movement 5 deep breathing chest expansion (lung icon), fresh color scheme, flat design style

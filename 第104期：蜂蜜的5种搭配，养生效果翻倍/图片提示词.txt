@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，金黄色蜂蜜从木勺缓缓流淌，背景是蜂巢纹理，光线柔和温暖，蜂蜜晶莹剔透，诱人光泽，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, golden honey slowly dripping from wooden spoon, honeycomb texture background, soft warm light, crystal clear honey with enticing sheen, food photography style, 4K quality
+
+图片2：蜂蜜柠檬水
+中文提示词：清新的蜂蜜柠檬水，透明玻璃杯，淡黄色液体，柠檬片漂浮，蜂蜜缓缓融入，冰块点缀，阳光照射，清爽夏日感，白色背景
+
+英文提示词：Refreshingly honey lemon water, transparent glass cup, pale yellow liquid, lemon slices floating, honey slowly dissolving, ice cubes, sunlight, refreshing summer feel, white background
+
+图片3：蜂蜜柚子茶
+中文提示词：诱人的蜂蜜柚子茶，透明玻璃罐，柚子皮丝和果肉清晰可见，蜂蜜浓稠，罐口有柚子片装饰，侧光照射，展示质感，木质背景
+
+英文提示词：Appetizing honey grapefruit tea, transparent glass jar, grapefruit peel shreds and pulp clearly visible, thick honey, grapefruit slice decoration at jar mouth, side lighting showing texture, wood background
+
+图片4：蜂蜜养生搭配图
+中文提示词：信息图设计，展示蜂蜜的5种黄金搭配，简洁图标风格，左上蜂蜜柠檬（太阳图标），右上蜂蜜雪梨（雪花图标），中间蜂蜜牛奶（月亮图标），左下蜂蜜柚子（果实图标），右下蜂蜜燕麦（谷物图标），温暖配色，扁平化设计
+
+英文提示词：Infographic design, showing 5 golden combinations of honey, simple icon style, top-left honey with lemon (sun icon), top-right honey with pear (snowflake icon), center honey with milk (moon icon), bottom-left honey with grapefruit (fruit icon), bottom-right honey with oatmeal (grain icon), warm color scheme, flat design

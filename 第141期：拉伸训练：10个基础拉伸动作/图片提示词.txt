@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性在瑜伽垫上做拉伸动作，穿着瑜伽服，展示优美的拉伸姿势，晨光透过窗户照射，柔和的光线，宁静的氛围，专业瑜伽摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing stretching exercises on yoga mat, wearing yoga clothes, showing beautiful stretching pose, morning light through window, soft light, peaceful atmosphere, professional yoga photography, 4K quality
+
+图片2：全身拉伸组合
+中文提示词：女性做全身拉伸，站立姿势，身体向侧弯曲，一手向侧上方伸展，展示优美的身体线条和柔韧性，自然光线
+
+英文提示词：Woman doing full body stretch, standing position, body bending to side, one hand reaching up to side, showing beautiful body lines and flexibility, natural light
+
+图片3：腿部拉伸
+中文提示词：女性做腿部前侧拉伸，站立，一手扶墙，一脚向后跟臀部，手抓住脚踝，展示腿部肌肉拉伸
+
+英文提示词：Woman doing front leg stretch, standing, one hand on wall, one foot back to glutes, hand holding ankle, showing leg muscle stretch
+
+图片4：5个拉伸动作图解
+中文提示词：信息图设计，展示5个全身拉伸动作，每个动作有简单的图示和说明，动作1颈部拉伸（颈部图标），动作2肩部拉伸（肩部图标），动作3胸部拉伸（胸部图标），动作4腿部拉伸（腿部图标），动作5侧拉伸（侧腰图标），淡蓝色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 full body stretching movements, each movement with simple illustration and description, movement 1 neck stretch (neck icon), movement 2 shoulder stretch (shoulder icon), movement 3 chest stretch (chest icon), movement 4 leg stretch (leg icon), movement 5 side stretch (side waist icon), light blue color scheme, flat design style

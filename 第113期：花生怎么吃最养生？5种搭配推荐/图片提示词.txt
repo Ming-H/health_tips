@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，带壳的花生和去壳的花生仁，花生仁淡红色外衣，有些许花生仁露出内部，木质背景，自然光照射，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, peanuts in shells and shelled peanut kernels, kernels with pale red skin, some showing inner flesh, wood background, natural light, food photography style, 4K quality
+
+图片2：水煮花生
+中文提示词：诱人的水煮花生，白色盘子，花生壳带纹理，有些许汤汁，盐粒点缀，新鲜饱满，侧光照射，展示质感，暖色调，美食特写
+
+英文提示词：Appetizing boiled peanuts, white plate, peanuts with textured shells, some juice, salt crystals, fresh and plump, side lighting showing texture, warm tones, gourmet close-up
+
+图片3：醋泡花生
+中文提示词：精致的醋泡花生，透明玻璃罐，花生浸泡在淡黄色米醋中，罐口密封，标签写着"醋泡花生"，白色背景，简洁构图
+
+英文提示词：Exquisite vinegar-pickled peanuts, transparent glass jar, peanuts soaked in pale yellow vinegar, sealed jar, label saying "vinegar-pickled peanuts", white background, simple composition
+
+图片4：5种花生吃法拼图
+中文提示词：信息图设计，5个圆形区域展示花生的5种吃法，左上水煮花生（碗图标），右上红皮花生衣（爱心图标），中间花生猪骨汤（汤锅图标），左下醋泡花生（玻璃罐图标），右下花生豆浆（杯子图标），米黄色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat peanuts, top-left boiled peanuts (bowl icon), top-right red skin peanuts (heart icon), center peanut rib soup (soup pot icon), bottom-left vinegar-pickled peanuts (glass jar icon), bottom-right peanut soy milk (cup icon), beige color scheme, flat design style

@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，新鲜的胡萝卜，橙红色表皮，有些许胡萝卜缨，白色背景，柔和光线，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, fresh carrots, orange-red skin, some green tops, white background, soft light, food photography style, 4K quality
+
+图片2：胡萝卜炒蛋
+中文提示词：诱人的胡萝卜炒蛋，白色盘子，胡萝卜丝呈橙红色，鸡蛋呈金黄色，葱花绿色点缀，色彩对比鲜明，餐厅级摆盘
+
+英文提示词：Appetizing carrot scrambled eggs, white plate, orange-red carrot strips, golden yellow eggs, green onion garnish, strong color contrast, restaurant-grade plating
+
+图片3：胡萝卜玉米排骨汤
+中文提示词：精致的胡萝卜玉米排骨汤，透明玻璃碗，胡萝卜块橙色，玉米粒黄色，汤汁清亮，暖色调，勺子舀起展示食材
+
+英文提示词：Exquisite carrot corn rib soup, transparent glass bowl, orange carrot chunks, yellow corn kernels, clear soup, warm tones, spoon lifting showing ingredients
+
+图片4：5种胡萝卜吃法拼图
+中文提示词：信息图设计，5个圆形区域展示胡萝卜的5种吃法，左上胡萝卜炒蛋（炒锅图标），右上胡萝卜玉米排骨汤（汤锅图标），中间凉拌胡萝卜丝（沙拉图标），左下胡萝卜汁（杯子图标），右下蒸胡萝卜（蒸笼图标），橙红色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat carrots, top-left carrot scrambled eggs (stir-fry pan icon), top-right carrot corn rib soup (soup pot icon), center cold carrot strips (salad icon), bottom-left carrot juice (cup icon), bottom-right steamed carrot (steamer icon), orange-red color scheme, flat design style

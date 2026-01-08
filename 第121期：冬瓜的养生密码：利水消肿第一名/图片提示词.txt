@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，完整的冬瓜和切开的冬瓜，冬瓜表皮深绿色，冬瓜肉白色，木质背景，自然光照射，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, whole winter melon and cut winter melon, deep green skin, white flesh, wood background, natural light, food photography style, 4K quality
+
+图片2：冬瓜排骨汤
+中文提示词：诱人的冬瓜排骨汤，透明玻璃碗，冬瓜块白色透明，排骨肉香浓，汤汁清亮，有些许姜片点缀，暖色调，食物特写
+
+英文提示词：Appetizing winter melon rib soup, transparent glass bowl, white transparent winter melon chunks, aromatic ribs, clear soup, some ginger slices as garnish, warm tones, food close-up
+
+图片3：冬瓜海带汤
+中文提示词：精致的冬瓜海带汤，白色瓷碗，冬瓜块白色透明，海带丝深褐色，汤汁清亮，有些许香菜点缀，清爽色调
+
+英文提示词：Exquisite winter melon and kelp soup, white porcelain bowl, white transparent winter melon chunks, dark brown kelp strips, clear soup, some cilantro as garnish, refreshing tones
+
+图片4：5种冬瓜吃法拼图
+中文提示词：信息图设计，5个圆形区域展示冬瓜的5种吃法，左上冬瓜排骨汤（汤锅图标），右上冬瓜炒肉（炒锅图标），中间冬瓜海带汤（汤碗图标），左下冬瓜虾仁汤（虾图标），右下冬瓜汁（杯子图标），绿色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat winter melon, top-left winter melon rib soup (soup pot icon), top-right winter melon stir-fry with meat (stir-fry pan icon), center winter melon kelp soup (soup bowl icon), bottom-left winter melon shrimp soup (shrimp icon), bottom-right winter melon juice (cup icon), green color scheme, flat design style

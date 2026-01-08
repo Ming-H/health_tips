@@ -1,0 +1,24 @@
+图片1：封面图
+中文提示词：温馨的卧室场景，女性舒适地躺在床上，温暖的床头灯光，柔和的月光透过窗帘，宁静的睡眠氛围，高清摄影，温馨色调
+
+英文提示词：Cozy bedroom scene, woman sleeping comfortably in bed, warm bedside lamp light, soft moonlight through curtains, peaceful sleep atmosphere, high-resolution photography, warm color scheme
+
+图片2：睡眠环境
+中文提示词：理想的睡眠环境布置，舒适的床铺，遮光窗帘，安静的氛围，温度计显示适宜温度，温馨的卧室设计，室内设计摄影
+
+英文提示词：Ideal sleep environment setup, comfortable bed, blackout curtains, quiet atmosphere, thermometer showing suitable temperature, cozy bedroom design, interior design photography
+
+图片3：睡前仪式
+中文提示词：女性睡前放松场景，泡脚或喝温牛奶，温馨的灯光，舒适的家居服，放松的表情，生活方式摄影
+
+英文提示词：Woman's bedtime relaxation scene, soaking feet or drinking warm milk, warm lighting, comfortable loungewear, relaxed expression, lifestyle photography
+
+图片4：10个方法图示
+中文提示词：信息图设计，展示10个改善睡眠的方法，每个方法配有简洁图标，清晰的步骤说明，扁平化设计，柔和的蓝色和紫色色调
+
+英文提示词：Infographic design, showing 10 methods to improve sleep, each method with simple icons, clear step instructions, flat design, soft blue and purple color scheme
+
+图片5：睡眠质量对比
+中文提示词：对比图，左侧失眠状态（疲惫、黑眼圈），右侧良好睡眠状态（精神饱满、皮肤好），前后对比效果，明显的改善
+
+英文提示词：Comparison image, left side shows insomnia state (tired, dark circles), right side shows good sleep state (energetic, good skin), before-after comparison effect, obvious improvement

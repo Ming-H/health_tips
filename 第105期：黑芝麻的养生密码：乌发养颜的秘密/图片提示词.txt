@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，一把饱满的黑芝麻散落在白色盘子上，部分芝麻堆成小山状，乌黑发亮的色泽，柔和的光线，纯净的白色背景，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, a handful of plump black sesame seeds scattered on a white plate, some seeds piled in a small mound, shiny black color, soft light, pure white background, food photography style, 4K quality
+
+图片2：黑芝麻糊
+中文提示词：诱人的黑芝麻糊，白色瓷碗，浓稠的黑芝麻糊，表面光滑细腻，撒少许白芝麻点缀，勺子舀起展示质地，深色调对比，温暖氛围
+
+英文提示词：Appetizing black sesame paste, white porcelain bowl, thick black sesame paste, smooth and delicate surface, sprinkled with a few white sesame seeds, spoon lifting showing texture, dark tone contrast, warm atmosphere
+
+图片3：黑芝麻核桃露
+中文提示词：精致的黑芝麻核桃露，透明玻璃杯，深棕色液体，表面撒少许核桃碎，杯口有泡沫，旁边放着核桃和黑芝麻原料，木质背景，温馨氛围
+
+英文提示词：Exquisite black sesame and walnut milk, transparent glass cup, dark brown liquid, sprinkled with some crushed walnuts on surface, foam at cup rim, raw walnuts and black sesame beside, wood background, cozy atmosphere
+
+图片4：5种黑芝麻吃法拼图
+中文提示词：信息图设计，5个圆形区域展示黑芝麻的5种吃法，左上黑芝麻糊（碗图标），右上黑芝麻核桃露（杯子图标），中间黑芝麻豆浆（豆浆机图标），左下芝麻酱拌面（面条图标），右下黑芝麻汤圆（汤圆图标），黑白配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat black sesame, top-left black sesame paste (bowl icon), top-right black sesame walnut milk (cup icon), center black sesame soy milk (soy milk maker icon), bottom-left sesame sauce noodles (noodle icon), bottom-right black sesame tangyuan (tangyuan icon), black and white color scheme, flat design style

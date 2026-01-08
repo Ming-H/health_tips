@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性做哑铃侧平举动作，穿着运动服，展示完美的肩部线条，直角肩明显，充满力量感，专业健身摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing dumbbell lateral raises, wearing workout clothes, showing perfect shoulder lines, distinct right-angle shoulders, full of strength, professional fitness photography, 4K quality
+
+图片2：侧平举动作
+中文提示词：女性做标准侧平举，站立，双手各持哑铃，双臂向两侧平举至肩膀高度，展示三角肌中束发力，肩部线条优美
+
+英文提示词：Woman doing standard lateral raises, standing, holding dumbbells in both hands, arms lifting to sides to shoulder height, showing middle deltoid engagement, beautiful shoulder lines
+
+图片3：哑铃推举
+中文提示词：女性做哑铃推举，站立或坐姿，双手各持哑铃，向上推举至手臂伸直，展示三角肌发力，肩部肌肉紧致
+
+英文提示词：Woman doing dumbbell overhead press, standing or sitting, holding dumbbells in both hands, pressing up until arms extended, showing deltoid engagement, tight shoulder muscles
+
+图片4：5个肩部动作图解
+中文提示词：信息图设计，展示5个肩部训练动作，每个动作有简单的图示和说明，动作1哑铃推举（推举图标），动作2侧平举（侧平举图标），动作3前平举（前平举图标），动作4俯身飞鸟（飞鸟图标），动作5肩部绕环（绕环图标），浅蓝色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 shoulder training movements, each movement with simple illustration and description, movement 1 dumbbell press (press icon), movement 2 lateral raises (lateral raise icon), movement 3 front raises (front raise icon), movement 4 rear flyes (fly icon), movement 5 shoulder circles (circle icon), light blue color scheme, flat design style

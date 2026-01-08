@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性做卷腹动作，穿着运动服，在瑜伽垫上，展示腹部肌肉紧致，马甲线明显，充满力量感，专业健身摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing crunches, wearing workout clothes, on yoga mat, showing tight abdominal muscles, visible abs lines, full of strength, professional fitness photography, 4K quality
+
+图片2：卷腹动作
+中文提示词：女性做标准卷腹，仰卧在瑜伽垫上，用腹部力量将上半身卷起，下背部贴地，双手放在耳侧，展示腹部肌肉发力
+
+英文提示词：Woman doing standard crunches, lying on yoga mat, lifting upper body with abdominal strength, lower back on ground, hands beside ears, showing abdominal muscle engagement
+
+图片3：侧卷腹动作
+中文提示词：女性做侧卷腹，侧卧在瑜伽垫上，用侧腹力量将上半身卷起，展示侧腹肌肉紧致，动作标准
+
+英文提示词：Woman doing side crunches, lying on side on yoga mat, lifting upper body with side abdominal strength, showing tight side abs, standard movement
+
+图片4：5个腹部动作图解
+中文提示词：信息图设计，展示5个腹部训练动作，每个动作有简单的图示和说明，动作1卷腹（卷腹图标），动作2仰卧抬腿（抬腿图标），动作3侧卷腹（侧卷腹图标），动作4平板支撑（支撑图标），动作5蹬单车（骑车图标），青色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 abdominal training movements, each movement with simple illustration and description, movement 1 crunches (crunch icon), movement 2 leg raises (leg raise icon), movement 3 side crunches (side crunch icon), movement 4 plank (support icon), movement 5 bicycle kicks (cycling icon), cyan color scheme, flat design style

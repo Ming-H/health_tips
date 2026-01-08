@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性在办公室做颈部侧拉伸，穿着职业装，坐在办公椅上，头部向一侧倾斜，手轻轻按压头部，动作舒缓，办公室环境，生活方式摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing neck side stretch in office, wearing business attire, sitting on office chair, head tilting to side, hand gently pressing head, slow movement, office environment, lifestyle photography, 4K quality
+
+图片2：颈部侧拉伸
+中文提示词：女性做颈部侧拉伸，坐姿，背部挺直，头部向左侧倾斜，左手轻轻按压头部增加拉伸，展示颈部肌肉拉伸
+
+英文提示词：Woman doing neck side stretch, sitting, back straight, head tilting to left, left hand gently pressing head for increased stretch, showing neck muscle stretch
+
+图片3：颈部收下巴
+中文提示词：女性做颈部收下巴动作，站姿或坐姿，收下巴做双下巴动作，展示颈部前侧肌肉发力，动作标准
+
+英文提示词：Woman doing chin tucks, standing or sitting, tucking chin making double chin action, showing front neck muscle engagement, standard movement
+
+图片4：5个颈部动作图解
+中文提示词：信息图设计，展示5个颈部训练动作，每个动作有简单的图示和说明，动作1颈部侧拉伸（拉伸图标），动作2颈部转动（转动图标），动作3颈部前后拉伸（拉伸图标），动作4收下巴（下巴图标），动作5颈部绕环（绕环图标），浅绿色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 neck training movements, each movement with simple illustration and description, movement 1 neck side stretch (stretch icon), movement 2 neck rotation (rotation icon), movement 3 neck front-back stretch (stretch icon), movement 4 chin tucks (chin icon), movement 5 neck circles (circle icon), light green color scheme, flat design style

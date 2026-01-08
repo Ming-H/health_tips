@@ -1,0 +1,35 @@
+# 第450期：好物分享完整版 - AI图片生成提示词
+
+## 图片1：封面图 - 100件养生好物大集合
+**提示词：**
+Massive product collage showcasing 100 wellness items in organized grid layout. Items arranged in 5 categories by color coding: Yellow section (Drawer essentials: 20 items like goji, red dates, rose tea, essential oil), Red section (Medicine cabinet: 30 items like medications, first aid supplies, medical devices), Blue section (Exercise equipment: 15 items like yoga mat, resistance bands, massage gun), Green section (Tea collection: 30 tea varieties in beautiful packaging), Purple section (Supplements: 5 items like fish oil, collagen, probiotics, vitamin D, melatonin). Each item clearly visible, professional product photography style, clean white background, pastel color accents, "100件养生好物" (100 Wellness Items) title at top, star ratings on popular items. Bright studio lighting, high resolution, Amazon/ecommerce mega-collection style, comprehensive product showcase, 4K quality
+
+**中文提示词：**
+100件养生产品的巨大拼贴，以网格布局组织展示。物品按颜色编码分为5类：黄色区域（抽屉必备：20件如枸杞、红枣、玫瑰花茶、精油），红色区域（药箱：30件如药品、急救用品、医疗设备），蓝色区域（运动器材：15件如瑜伽垫、弹力带、筋膜枪），绿色区域（茶包收藏：30种茶包精美包装），紫色区域（补充剂：5件如鱼油、胶原蛋白、益生菌、维生素D、褪黑素）。每件物品都清晰可见，专业产品摄影风格，干净白色背景，柔和色彩点缀，顶部标题"100件养生好物"，热门物品上有星级评级。明亮的摄影棚灯光，高分辨率，亚马逊/电商超大合集风格，全面产品展示，4K质量
+
+---
+
+## 图片2：分类展示与价格区间
+**提示词：**
+Infographic showing 100 wellness items categorized by price ranges and types. Left section: Five category cards with icons and item counts - 养生抽屉(20), 养生药箱(30), 养生器械(15), 养生茶包(30), 养生补剂(5). Right section: Price tier visualization with stacked horizontal bars: Under 20元 (5 items), 20-50元 (25 items), 50-100元 (30 items), 100-200元 (25 items), 200-500元 (10 items), 500+元 (5 items). Each bar color-coded, showing representative items with small thumbnail images. Bottom section: Investment tier recommendations - 入门级(200-500元, 10 essential items), 标准级(500-1500元, 25 items), 完整级(1500-5000元, 50 items), 顶级(5000+元, all 100 items). Modern clean infographic design, pastel colors, Chinese labels, visual hierarchy, professional shopping guide style, 4K quality
+
+**中文提示词：**
+100件养生物品按价格区间和类型分类的信息图表。左侧：五个类别卡片带图标和物品数量 - 养生抽屉(20)、养生药箱(30)、养生器械(15)、养生茶包(30)、养生补剂(5)。右侧：价格层级可视化，堆叠水平条 - 20元以下(5件)、20-50元(25件)、50-100元(30件)、100-200元(25件)、200-500元(10件)、500元以上(5件)。每条颜色编码，显示代表性物品的小缩略图。底部：投资层级推荐 - 入门级(200-500元，10件必备)、标准级(500-1500元，25件)、完整级(1500-5000元，50件)、顶级(5000元以上，全部100件)。现代干净信息图表设计，柔和色彩，中文标签，视觉层级，专业购物指南风格，4K质量
+
+---
+
+## 图片3：场景化推荐指南
+**提示词：**
+Visual guide showing wellness product recommendations for 4 different scenarios. Scene 1 "办公室场景" (Office Setting): Desk setup with wellness tea, steam eye mask, neck massager, massage cushion, blue light glasses, humidifier, ergonomic chair, standing desk, plants, essential oil diffuser. Scene 2 "居家场景" (Home Setting): Living room/bedroom with yoga mat, massage gun, foot bath, air purifier, humidifier, water purifier, massager, steam eye mask, diffuser, scale, BP monitor, glucose meter, thermometer, first aid kit, medicine cabinet. Scene 3 "旅行场景" (Travel Setting): Travel items organized - portable massage gun, steam eye masks, neck pillow, foot soak bag, tea packets, vitamins, bandages, motion sickness medicine. Scene 4 "送礼场景" (Gift Setting): Two gift collections - For elders (BP monitor, glucose meter, massager, foot bath, bird's nest), For friends (diffuser, essential oils, tea gift set, yoga mat, eye mask gift box). Lifestyle photography style, authentic settings, soft lighting, modern Chinese home interior, diverse scenarios, 4K quality
+
+**中文提示词：**
+4种不同场景的养生产品推荐视觉指南。场景1"办公室场景"：办公桌摆设养生茶、蒸汽眼罩、颈椎按摩仪、按摩坐垫、蓝光眼镜、加湿器、人体工学椅、站立式办公桌、绿植、香薰机。场景2"居家场景"：客厅/卧室有瑜伽垫、筋膜枪、泡脚桶、空气净化器、加湿器、净水器、按摩仪、蒸汽眼罩、香薰机、体重秤、血压计、血糖仪、体温计、急救箱、药箱。场景3"旅行场景"：旅行用品整理 - 便携筋膜枪、蒸汽眼罩、颈椎枕、泡脚袋、茶包、维生素、创可贴、晕车药。场景4"送礼场景"：两个礼品套装 - 送长辈（血压计、血糖仪、按摩仪、足浴盆、燕窝），送朋友（香薰机、精油、茶礼盒、瑜伽垫、眼罩礼盒）。生活方式摄影风格，真实场景，柔和光线，现代中式家居内饰，多样化场景，4K质量
+
+---
+
+## 图片4：避坑指南与购买原则
+**提示词：**
+Visual guide for smart wellness product purchasing. Top section: "容易闲置的物品" (Easily Idle Items) warning list with red X marks - Large fitness equipment (treadmill, spin bike), expensive massagers, exaggerated supplements, unsuitable products, impulse purchases. Each with simple illustration showing dust accumulation or unused state. Middle section: "5大购买原则" (5 Purchasing Principles) illustrated with checkmarks - 1) Assess needs first, 2) Read real reviews, 3) Start with small items, 4) Buy what you need not what you want, 5) Consider usage frequency and value. Bottom section: Decision flowchart infographic: Question "Do I really need it?" → Can I afford it? → Will I use it regularly? → Is it worth the price? → Yes (Purchase) / No (Wait). Clean infographic style, pastel background, Chinese labels, visual decision tree, smart shopping guide, educational illustration style, 4K quality
+
+**中文提示词：**
+明智购买养生产品的视觉指南。顶部："容易闲置的物品"警告清单带红色X标记 - 大型健身器材（跑步机、动感单车）、昂贵按摩仪、夸张保健品、不适合的产品、冲动购买。每个都有简单插图显示积灰或未使用状态。中间："5大购买原则"用对勾说明 - 1）先评估需求，2）看真实评价，3）从小件开始，4）买需要的不买想要的，5）考虑使用频率和性价比。底部：决策流程图信息图：问题"我真的需要吗？" → 能负担吗？ → 会经常用吗？ → 值这个价格吗？ → 是（购买）/否（等待）。干净信息图表风格，柔和背景，中文标签，视觉决策树，聪明购物指南，教育插图风格，4K质量

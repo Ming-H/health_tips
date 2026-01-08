@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性做深蹲动作，穿着运动leggings，展示完美的腿部线条，充满力量感，侧面角度展示标准姿势，专业健身摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing squats, wearing workout leggings, showing perfect leg lines, full of strength, side angle showing standard form, professional fitness photography, 4K quality
+
+图片2：深蹲动作
+中文提示词：女性做标准深蹲，双脚与肩同宽，臀部向后坐，下蹲至大腿与地面平行，背部挺直，侧面角度展示完美姿势
+
+英文提示词：Woman doing standard squats, feet shoulder-width apart, glutes back, squatting until thighs parallel to ground, back straight, side angle showing perfect form
+
+图片3：箭步蹲
+中文提示词：女性做箭步蹲，一脚向前迈出，下蹲至前后腿膝盖都成90度，上半身挺直，展示腿部肌肉发力
+
+英文提示词：Woman doing lunges, one leg stepping forward, squatting until both knees at 90 degrees, upper body straight, showing leg muscle engagement
+
+图片4：5个腿部动作图解
+中文提示词：信息图设计，展示5个腿部训练动作，每个动作有简单的图示和说明，动作1深蹲（深蹲图标），动作2箭步蹲（弓步图标），动作3侧弓步（侧弓步图标），动作4提踵（提踵图标），动作5腿屈伸（屈伸图标），青色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 leg training movements, each movement with simple illustration and description, movement 1 squats (squat icon), movement 2 lunges (lunge icon), movement 3 side lunges (side lunge icon), movement 4 calf raises (calf raise icon), movement 5 leg extensions (extension icon), cyan color scheme, flat design style

@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性在户外跳绳，穿着运动服，充满活力和动感，绳子在空中形成弧线，阳光照射，专业运动摄影，4K画质
+
+英文提示词：High-resolution photography, woman jumping rope outdoors, wearing workout clothes, full of energy and dynamism, rope forming arc in air, sunlight, professional sports photography, 4K quality
+
+图片2：基础跳绳
+中文提示词：女性做基础跳绳，双脚并拢轻轻跳起，绳子在脚下穿过，手臂自然下垂，展示正确的跳绳姿势
+
+英文提示词：Woman doing basic jump rope, feet together jumping lightly, rope passing under feet, arms naturally hanging, showing correct jumping rope form
+
+图片3：交替跳
+中文提示词：女性做交替跳，像跑步一样交替抬腿，配合绳子节奏，充满动感和活力
+
+英文提示词：Woman doing alternating jumps, alternating lifting legs like running, matching rope rhythm, full of dynamism and energy
+
+图片4：5个跳绳技巧图解
+中文提示词：信息图设计，展示5个跳绳训练技巧，每个技巧有简单的图示和说明，技巧1基础跳（跳绳图标），技巧2交替跳（跑步图标），技巧3高抬腿（高抬腿图标），技巧4双摇跳（双摇图标），技巧5间歇训练（时钟图标），橙色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 jump rope training techniques, each technique with simple illustration and description, technique 1 basic jump (rope icon), technique 2 alternating jump (running icon), technique 3 high knees (high knee icon), technique 4 double under (double rope icon), technique 5 interval training (clock icon), orange color scheme, flat design style

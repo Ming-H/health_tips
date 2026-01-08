@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，带皮的新鲜玉米和剥好的玉米粒，玉米粒呈金黄色，有些许玉米须，木质背景，自然光照射，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, fresh corn with husks and shelled corn kernels, kernels golden yellow, some corn silk, wood background, natural light, food photography style, 4K quality
+
+图片2：水煮玉米
+中文提示词：诱人的水煮玉米，白色盘子，玉米煮熟后呈金黄色，有些许热气，玉米粒饱满，侧光照射，展示质感，暖色调，美食特写
+
+英文提示词：Appetizing boiled corn, white plate, cooked corn golden yellow, steaming, plump kernels, side lighting showing texture, warm tones, gourmet close-up
+
+图片3：玉米排骨汤
+中文提示词：精致的玉米排骨汤，透明玻璃碗，玉米段呈黄色，排骨肉香浓，汤汁清亮，胡萝卜块点缀，勺子舀起展示食材，温馨氛围
+
+英文提示词：Exquisite corn rib soup, transparent glass bowl, corn segments yellow, ribs aromatic, clear soup, carrot chunks as garnish, spoon lifting showing ingredients, cozy atmosphere
+
+图片4：5种玉米吃法拼图
+中文提示词：信息图设计，5个圆形区域展示玉米的5种吃法，左上水煮玉米（玉米图标），右上玉米排骨汤（汤锅图标），中间玉米粥（粥碗图标），左下松仁玉米（炒锅图标），右下玉米汁（杯子图标），金黄色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat corn, top-left boiled corn (corn icon), top-right corn rib soup (soup pot icon), center corn porridge (porridge bowl icon), bottom-left pine nut corn (stir-fry pan icon), bottom-right corn juice (cup icon), golden yellow color scheme, flat design style

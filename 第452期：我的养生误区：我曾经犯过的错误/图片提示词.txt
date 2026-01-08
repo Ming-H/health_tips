@@ -1,0 +1,37 @@
+# 第452期：我的养生误区 - AI图片生成提示词
+
+## 图片1：封面图 - 7个养生误区警示
+**提示词：**
+Warning-style cover design showing 7 common wellness mistakes. Central warning symbol (⚠️) with "养生误区" (Wellness Mistakes) title. Surrounding icons representing 7 errors: 1. Handful of pills with X (over-supplementation), 2. Detox products with X (blind detox), 3. Exhausted person exercising (over-exercise), 4. Extreme diet foods (extreme dieting), 5. Person awake at night (ignoring sleep), 6. Stressed face (neglecting emotions), 7. Person following blindly with question mark (blind following). Alert colors (orange, yellow, red), modern infographic style, clear visual hierarchy, Chinese text, cautionary but helpful tone, professional warning design, 4K quality
+
+**中文提示词：**
+警示风格封面设计展示7个常见养生误区。中央警告符号(⚠️)配"养生误区"标题。周围7个错误图标：1.一把药丸带叉号(过度补充)，2.排毒产品带叉号(盲目排毒)，3.疲惫的人运动(过度运动)，4.极端饮食食物(极端饮食)，5.熬夜的人(忽视睡眠)，6.压力脸(忽视情绪)，7.盲目跟随的人带问号(盲目跟风)。警示色(橙、黄、红)，现代信息图风格，清晰视觉层次，中文文本，警示但有帮助的语气，专业警示设计，4K质量
+
+---
+
+## 图片2：错误vs正确做法对比
+**提示词：**
+Side-by-side comparison infographic showing wrong vs right wellness practices. Split design with red "X" side showing mistakes and green "✓" side showing correct approaches. Comparison 1: "补品" - Left: Many pills, Right: Balanced meals. Comparison 2: "运动" - Left: Exhausted workout, Right: Moderate exercise. Comparison 3: "饮食" - Left: Extreme diet, Right: Balanced plate. Comparison 4: "睡眠" - Left: Late night phone, Right: Peaceful sleep. Comparison 5: "情绪" - Left: Stressed face, Right: Calm meditation. Clear visual contrast, educational infographic style, Chinese labels, easy to understand comparison chart, 4K quality
+
+**中文提示词：**
+左右对比信息图展示错误vs正确养生做法。分割设计，红色"X"侧展示错误，绿色"✓"侧展示正确方法。对比1："补品"-左侧：多药丸，右侧：均衡餐。对比2："运动"-左侧：疲惫运动，右侧：适度运动。对比3："饮食"-左侧：极端饮食，右侧：均衡餐盘。对比4："睡眠"-左侧：深夜手机，右侧：安宁睡眠。对比5："情绪"-左侧：压力脸，右侧：平静冥想。清晰视觉对比，教育信息图风格，中文标签，易懂的对比图表，4K质量
+
+---
+
+## 图片3：踩坑成本统计图
+**提示词：**
+Financial loss visualization showing wellness mistake costs. Bar chart or pie chart showing expenses: "过度补品" (Over-supplementation) ¥5000, "盲目排毒" (Blind detox) ¥3000, "过度运动" (Over-exercise) ¥2000, "极端饮食" (Extreme diet) ¥2000, "盲目跟风" (Blind following) ¥8000. Total cost highlighted: "¥20,000+" in red with warning icon. Visual representation of wasted money, lesson learned text "避免这些坑，省下的钱够..." (Avoid these pits, save enough money to...), infographic style, warning colors, financial awareness design, Chinese text, 4K quality
+
+**中文提示词：**
+财务损失可视化展示养生误区成本。柱状图或饼图展示支出："过度补品"¥5000，"盲目排毒"¥3000，"过度运动"¥2000，"极端饮食"¥2000，"盲目跟风"¥8000。总成本高亮显示：红色"¥20,000+"配警告图标。浪费钱的视觉表现，教训文字"避免这些坑，省下的钱够..."，信息图风格，警示色，财务意识设计，中文文本，4K质量
+
+---
+
+## 图片4：正确养生观念思维导图
+**提示词：**
+Mind map infographic showing 7 correct wellness concepts. Center circle "正确养生观念" (Correct Wellness Concepts). Branch 1: "养生是生活方式" (Wellness is lifestyle) with daily routine icons. Branch 2: "养生需要系统" (Wellness needs system) with holistic health diagram. Branch 3: "养生需要坚持" (Wellness needs persistence) with calendar and consistency. Branch 4: "养生需要智慧" (Wellness needs wisdom) with brain and knowledge icons. Branch 5: "养生需要平衡" (Wellness needs balance) with yin-yang balance symbol. Branch 6: "养生需要时间" (Wellness needs time) with clock and patience. Branch 7: "养生是投资" (Wellness is investment) with growth chart. Soft pastel colors, clean modern design, inspiring and educational, Chinese text, professional mind map style, 4K quality
+
+**中文提示词：**
+思维导图信息图展示7个正确养生观念。中心圆"正确养生观念"。分支1："养生是生活方式"配日常作息图标。分支2："养生需要系统"配整体健康图。分支3："养生需要坚持"配日历和一致性。分支4："养生需要智慧"配大脑和知识图标。分支5："养生需要平衡"配阴阳平衡符号。分支6："养生需要时间"配时钟和耐心。分支7："养生是投资"配成长图表。柔和色彩，现代设计，激励和教育，中文文本，专业思维导图风格，4K质量
+
+---

@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，红豆和薏米混合在一起，红豆深红色，薏米白色圆形，两种食材形成对比，柔和的自然光，木质背景，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, red beans and job's tears mixed together, deep red beans, white round job's tears, two ingredients creating contrast, soft natural light, wood background, food photography style, 4K quality
+
+图片2：红豆薏米粥
+中文提示词：诱人的红豆薏米粥，白色瓷碗，粥品浓稠，红豆和薏米清晰可见，有些许薏米开花，暖色调，勺子舀起展示质地，食物特写，温馨氛围
+
+英文提示词：Appetizing red bean and job's tears porridge, white porcelain bowl, thick porridge, red beans and job's tears clearly visible, some job's tears bloomed, warm tones, spoon lifting showing texture, food close-up, cozy atmosphere
+
+图片3：红豆薏米茶
+中文提示词：精致的红豆薏米茶，透明玻璃杯，茶汤呈淡黄色，红豆和薏米在杯底，旁边放着炒好的红豆薏米原料，白色背景，清新自然
+
+英文提示词：Exquisite red bean and job's tears tea, transparent glass cup, pale yellow tea liquid, red beans and job's tears at bottom, raw roasted ingredients beside, white background, fresh and natural
+
+图片4：5种红豆薏米吃法拼图
+中文提示词：信息图设计，5个圆形区域展示红豆薏米的5种吃法，左上红豆薏米粥（碗图标），右上红豆薏米茶（茶杯图标），中间红豆薏米豆浆（豆浆机图标），左下红豆薏米汤（汤锅图标），右下红豆薏米糊（碗图标），红白配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat red beans and job's tears, top-left porridge (bowl icon), top-right tea (tea cup icon), center soy milk (soy milk maker icon), bottom-left soup (soup pot icon), bottom-right paste (bowl icon), red and white color scheme, flat design style

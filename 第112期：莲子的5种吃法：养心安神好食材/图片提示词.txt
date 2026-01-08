@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，完整的莲子和去壳的莲子仁，莲子仁淡黄色，有些许莲子芯，木质背景，柔和光线，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, whole lotus seeds and shelled lotus seed kernels, kernels pale yellow, some with green embryo inside, wood background, soft light, food photography style, 4K quality
+
+图片2：莲子百合汤
+中文提示词：精致的莲子百合汤，白色瓷碗，莲子饱满，百合片洁白，汤汁清亮，顶部撒少许枸杞，勺子舀起展示食材，暖色调，食物特写
+
+英文提示词：Exquisite lotus seed and lily bulb soup, white porcelain bowl, plump lotus seeds, white lily bulb slices, clear soup, sprinkled with a few goji berries on top, spoon lifting showing ingredients, warm tones, food close-up
+
+图片3：莲子银耳汤
+中文提示词：诱人的莲子银耳汤，透明玻璃碗，银耳胶质丰富，莲子饱满，百合片点缀，汤汁清亮，侧光照射展示胶质质感，温馨氛围
+
+英文提示词：Appetizing lotus seed and tremella soup, transparent glass bowl, rich tremella with gelatinous texture, plump lotus seeds, lily bulb slices as garnish, clear soup, side lighting showing gelatinous texture, cozy atmosphere
+
+图片4：5种莲子吃法拼图
+中文提示词：信息图设计，5个圆形区域展示莲子的5种吃法，左上莲子百合汤（碗图标），右上莲子银耳汤（银耳图标），中间莲子粥（粥碗图标），左下莲子炖鸡汤（汤锅图标），右下糖渍莲子（糖罐图标），淡黄色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat lotus seeds, top-left lotus lily soup (bowl icon), top-right lotus tremella soup (tremella icon), center lotus porridge (porridge bowl icon), bottom-left lotus chicken soup (soup pot icon), bottom-right candied lotus seeds (sugar jar icon), pale yellow color scheme, flat design style

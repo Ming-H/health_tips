@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性在户外快走，穿着运动服，充满活力，步伐有力，阳光照射，专业运动摄影，4K画质
+
+英文提示词：High-resolution photography, woman power walking outdoors, wearing workout clothes, full of energy, powerful strides, sunlight, professional sports photography, 4K quality
+
+图片2：正确走路姿势
+中文提示词：女性展示正确的走路姿势，上身挺直抬头挺胸，手臂自然摆动，步速较快，动作标准
+
+英文提示词：Woman showing correct walking form, upper body straight, chest up, arms naturally swinging, fast walking pace, standard movement
+
+图片3：加大摆臂
+中文提示词：女性走路时加大摆臂，手臂弯曲90度前后大幅度摆动，配合步伐节奏，充满力量感
+
+英文提示词：Woman walking with exaggerated arm swing, arms bent 90 degrees swinging back and forth, matching stride rhythm, full of strength
+
+图片4：5个走路技巧图解
+中文提示词：信息图设计，展示5个走路健身技巧，每个技巧有简单的图示和说明，技巧1正确姿势（姿势图标），技巧2加快步速（速度图标），技巧3加大摆臂（摆臂图标），技巧4倒走训练（倒走图标），技巧5间歇快走（间歇图标），浅绿色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 walking fitness tips, each tip with simple illustration and description, tip 1 correct form (posture icon), tip 2 increase speed (speed icon), tip 3 exaggerate arm swing (arm swing icon), tip 4 backward walking (backward walking icon), tip 5 interval walking (interval icon), light green color scheme, flat design style

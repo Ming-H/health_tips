@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性做波比跳，穿着运动服，展示完整的动作流程，充满力量感和动感，专业健身摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing burpees, wearing workout clothes, showing complete movement flow, full of strength and dynamism, professional fitness photography, 4K quality
+
+图片2：波比跳动作
+中文提示词：女性做标准波比跳，从站立到下蹲到跳跃，展示完整的动作流程，动作连贯有力，充满力量感
+
+英文提示词：Woman doing standard burpees, showing complete movement flow from standing to squat to jump, continuous powerful movement, full of strength
+
+图片3：登山跑动作
+中文提示词：女性做登山跑，俯卧撑姿势，快速交替将膝盖向胸口拉，保持背部平直，动作快速有力
+
+英文提示词：Woman doing mountain climbers, plank position, rapidly alternating knees to chest, keeping back flat, fast and powerful movement
+
+图片4：5个全身动作图解
+中文提示词：信息图设计，展示5个全身训练动作，每个动作有简单的图示和说明，动作1波比跳（波比跳图标），动作2登山跑（登山图标），动作3深蹲跳（蹲跳图标），动作4开合跳（开合跳图标），动作5高抬腿（高抬腿图标），红色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 full-body training movements, each movement with simple illustration and description, movement 1 burpees (burpee icon), movement 2 mountain climbers (climbing icon), movement 3 squat jumps (squat jump icon), movement 4 jumping jacks (jumping jack icon), movement 5 high knees (high knee icon), red color scheme, flat design style

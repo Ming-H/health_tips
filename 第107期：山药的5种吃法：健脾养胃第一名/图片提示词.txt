@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，一根新鲜的山药，旁边放着切好的山药段，山药表面有泥土痕迹，白色肉质，淡黄色表皮，木质背景，自然光，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, a fresh yam, cut yam segments beside, yam with soil traces, white flesh, pale yellow skin, wood background, natural light, food photography style, 4K quality
+
+图片2：山药红枣粥
+中文提示词：诱人的山药红枣粥，白色瓷碗，米粥浓稠，山药块软糯，红枣饱满，暖色调，勺子舀起展示食材，食物特写，温馨氛围
+
+英文提示词：Appetizing yam and red date porridge, white porcelain bowl, thick rice porridge, soft yam chunks, plump red dates, warm tones, spoon lifting showing ingredients, food close-up, cozy atmosphere
+
+图片3：蓝莓山药
+中文提示词：精致的蓝莓山药甜品，白色盘子，山药泥塑形成球形或花型，顶部淋上蓝紫色蓝莓酱，有些许蓝莓点缀，清新色调，餐厅级摆盘
+
+英文提示词：Exquisite blueberry yam dessert, white plate, yam puree shaped into spheres or flower shapes, topped with blue-purple blueberry sauce, some fresh blueberries as garnish, fresh tones, restaurant-grade plating
+
+图片4：5种山药吃法拼图
+中文提示词：信息图设计，5个圆形区域展示山药的5种吃法，左上山药红枣粥（碗图标），右上蒸山药（蒸笼图标），中间山药排骨汤（汤锅图标），左下蓝莓山药（甜品图标），右下山药炒木耳（炒锅图标），温暖配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat yam, top-left yam red date porridge (bowl icon), top-right steamed yam (steamer icon), center yam rib soup (soup pot icon), bottom-left blueberry yam (dessert icon), bottom-right yam with wood ear (stir-fry pan icon), warm color scheme, flat design style

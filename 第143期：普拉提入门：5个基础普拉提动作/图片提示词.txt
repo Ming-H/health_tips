@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性做普拉提百次拍击，穿着运动服，在瑜伽垫上，上身抬起，双臂快速拍打，展示核心肌肉紧致，专业健身摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing Pilates hundred, wearing workout clothes, on yoga mat, upper body lifted, arms rapidly beating, showing tight core muscles, professional fitness photography, 4K quality
+
+图片2：百次拍击
+中文提示词：女性做普拉提百次拍击，仰卧在瑜伽垫上，上身抬起，双腿抬起成桌面式，双臂在身体两侧快速拍打，展示核心发力
+
+英文提示词：Woman doing Pilates hundred, lying on yoga mat, upper body lifted, legs in tabletop position, arms rapidly beating at sides, showing core engagement
+
+图片3：桥式
+中文提示词：女性做普拉提桥式，仰卧在瑜伽垫上，臀部发力将身体抬起，身体从肩膀到膝盖成一条直线，展示臀部和核心肌肉紧致
+
+英文提示词：Woman doing Pilates bridge, lying on yoga mat, lifting body with glute strength, body in straight line from shoulders to knees, showing tight glute and core muscles
+
+图片4：5个普拉提动作图解
+中文提示词：信息图设计，展示5个普拉提基础动作，每个动作有简单的图示和说明，动作1百次拍击（拍打图标），动作2单腿拉伸（拉伸图标），动作3双腿伸展（伸展图标），动作4剪刀式（剪刀图标），动作5桥式（桥形图标），浅粉色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 basic Pilates movements, each movement with simple illustration and description, movement 1 hundred (beat icon), movement 2 single leg stretch (stretch icon), movement 3 double leg stretch (stretch icon), movement 4 scissors (scissors icon), movement 5 bridge (bridge icon), light pink color scheme, flat design style

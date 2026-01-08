@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，新鲜的西红柿，红色鲜艳，有些许西红柿蒂，白色背景，柔和光线，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, fresh tomatoes, bright red, some with green stems, white background, soft light, food photography style, 4K quality
+
+图片2：西红柿炒蛋
+中文提示词：诱人的西红柿炒蛋，白色盘子，西红柿块红色，鸡蛋金黄色，有些许西红柿汁包裹，葱花绿色点缀，色彩对比鲜明，餐厅级摆盘
+
+英文提示词：Appetizing tomato scrambled eggs, white plate, red tomato chunks, golden yellow eggs, some tomato juice coating, green onion garnish, strong color contrast, restaurant-grade plating
+
+图片3：糖拌西红柿
+中文提示词：精致的糖拌西红柿，透明玻璃碗，西红柿片鲜红，白糖颗粒晶莹，有些许汁液，夏日清爽感，侧光照射，展示质感
+
+英文提示词：Exquisite sugar-marinated tomatoes, transparent glass bowl, bright red tomato slices, crystal sugar granules, some juice, summer refreshment feel, side lighting showing texture
+
+图片4：5种西红柿吃法拼图
+中文提示词：信息图设计，5个圆形区域展示西红柿的5种吃法，左上西红柿炒蛋（炒锅图标），右上西红柿牛腩（肉块图标），中间糖拌西红柿（糖罐图标），左下西红柿鸡蛋汤（汤碗图标），右下西红柿汁（杯子图标），红色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat tomatoes, top-left tomato scrambled eggs (stir-fry pan icon), top-right tomato beef brisket (meat chunk icon), center sugar-marinated tomatoes (sugar jar icon), bottom-left tomato egg soup (soup bowl icon), bottom-right tomato juice (cup icon), red color scheme, flat design style

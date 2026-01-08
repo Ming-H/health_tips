@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，25种养生食材拼盘，包括红枣、枸杞、生姜、蜂蜜、黑芝麻、核桃、山药、红豆薏米、银耳、百合、莲子、绿豆、红薯、玉米、胡萝卜、南瓜、西兰花、菠菜、西红柿、黄瓜、冬瓜、茄子、芹菜等，色彩丰富，排列整齐，木质背景，自然光照射，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, 25 wellness ingredients platter, including red dates, goji berries, ginger, honey, black sesame, walnuts, yam, red beans and job's tears, tremella, lily bulbs, lotus seeds, mung beans, sweet potatoes, corn, carrots, pumpkin, broccoli, spinach, tomatoes, cucumbers, winter melon, eggplant, celery, etc., rich colors, neatly arranged, wood background, natural light, food photography style, 4K quality
+
+图片2：食材分类图
+中文提示词：信息图设计，展示25种食材的5大分类，补气养血类（红色区域），滋补养生类（黄色区域），安神助眠类（紫色区域），根茎类蔬菜（绿色区域），叶菜瓜果类（蓝色区域），每个区域列出代表性食材，清晰分类，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 major categories of 25 ingredients, Qi and blood nourishing category (red area), tonic wellness category (yellow area), calming and sleep aid category (purple area), root vegetables (green area), leafy vegetables and fruits (blue area), each area listing representative ingredients, clear classification, flat design style
+
+图片3：季节养生食材图
+中文提示词：信息图设计，展示四季养生食材推荐，春季（绿色区域，韭菜、菠菜、芹菜），夏季（红色区域，绿豆、黄瓜、冬瓜），秋季（黄色区域，银耳、百合、萝卜），冬季（蓝色区域，红枣、生姜、羊肉），每个季节3种代表性食材，清新配色，扁平化设计风格
+
+英文提示词：Infographic design, showing seasonal wellness ingredient recommendations, Spring (green area, chives, spinach, celery), Summer (red area, mung beans, cucumbers, winter melon), Autumn (yellow area, tremella, lily bulbs, radish), Winter (blue area, red dates, ginger, lamb), 3 representative ingredients per season, fresh color scheme, flat design style
+
+图片4：养生食用指南图
+中文提示词：信息图设计，展示养生食用的三大原则，适量原则（天平图标），搭配原则（拼图图标），烹饪原则（蒸笼图标），每个原则配有简要说明，简洁明了，扁平化设计风格，温暖色调
+
+英文提示词：Infographic design, showing three principles of wellness eating, moderation principle (scale icon), combination principle (puzzle icon), cooking principle (steamer icon), each principle with brief explanation, concise and clear, flat design style, warm color scheme

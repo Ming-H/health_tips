@@ -1,0 +1,35 @@
+# 第403期：家用养生器械测评 - AI图片生成提示词
+
+## 图片1：封面图 - 养生器械全家福
+**提示词：**
+Product photography collage of 15 home wellness devices neatly arranged on clean white background. Row 1 (Fitness): Yoga mat (rolled), yoga blocks, resistance bands set, jump rope with counter. Row 2 (Relaxation): Electric foot bath basin, massage gun, neck massager, massage seat cushion. Row 3 (Health Monitoring): Smart body fat scale, blood pressure monitor, blood glucose meter, digital thermometer. Row 4 (Environment): Essential oil diffuser/humidifier, air purifier, water purifier pitcher. Each item with a star rating badge (3-5 stars) in Chinese. Bright studio lighting, high-end product photography, clean minimalist aesthetic, pastel color accents, 4K quality, Amazon/ecommerce product showcase style
+
+**中文提示词：**
+15种家用养生器械的产品摄影拼贴，整齐排列在干净的白色背景上。第一行（健身）：瑜伽垫（卷起）、瑜伽砖、弹力带套装、带计数器的跳绳。第二行（放松）：电动泡脚桶、筋膜枪、颈椎按摩仪、按摩坐垫。第三行（健康监测）：智能体脂秤、血压计、血糖仪、电子体温计。第四行（环境）：香薰机/加湿器、空气净化器、净水器壶。每件物品都有中文星级评级徽章（3-5星）。明亮的摄影棚灯光，高端产品摄影，干净极简美学，柔和色彩点缀，4K质量，亚马逊/电商产品展示风格
+
+---
+
+## 图片2：器械使用场景展示
+**提示词：**
+Lifestyle photography showing 4 wellness device usage scenes in modern Chinese home. Scene 1: Young woman doing yoga on mat in bright living room, morning sunlight. Scene 2: Woman relaxing with electric foot bath while watching TV, cozy evening setting. Scene 3: Person using massage gun on leg after workout, home gym corner. Scene 4: Elderly person checking blood pressure with family member nearby, warm bedroom. Each scene capturing authentic wellness moments, soft natural lighting, modern minimalist interior, Chinese wellness lifestyle, diverse age groups, emotional wellbeing, 4K quality, lifestyle magazine photography style
+
+**中文提示词：**
+生活方式摄影展示4个养生器械使用场景，现代中式家居。场景1：年轻女性在明亮的客厅瑜伽垫上做瑜伽，晨光。场景2：女性看电视时享受电动泡脚，温馨的晚间场景。场景3：运动后用筋膜枪按摩腿部，家庭健身角。场景4：老年人在家人陪伴下检查血压，温暖的卧室。每个场景都捕捉真实的养生时刻，柔和自然光，现代极简内饰，中式养生生活方式，不同年龄层，情感健康，4K质量，生活方式杂志摄影风格
+
+---
+
+## 图片3：分类与价格对比图表
+**提示词：**
+Infographic showing wellness device categories and price comparison. Four category sections: 1) Fitness Equipment (Yoga mat 100-300元, Yoga bricks 30-80元, Resistance bands 50-150元, Jump rope 30-100元). 2) Relaxation Devices (Foot bath 100-500元, Massage gun 300-2000元, Massager 200-800元, Massage cushion 150-400元). 3) Health Monitors (Scale 50-300元, BP monitor 200-600元, Glucose meter 100-300元, Thermometer 30-80元). 4) Environment Devices (Diffuser 100-500元, Air purifier 500-3000元, Water purifier 1000-5000元). Color-coded by category, star ratings indicated, clean modern infographic design, Chinese text, pastel background, professional health magazine illustration style
+
+**中文提示词：**
+信息图表展示养生器械分类和价格对比。四个分类部分：1）健身器材（瑜伽垫100-300元，瑜伽砖30-80元，弹力带50-150元，跳绳30-100元）。2）放松设备（泡脚桶100-500元，筋膜枪300-2000元，按摩仪200-800元，按摩坐垫150-400元）。3）健康监测器（秤50-300元，血压计200-600元，血糖仪100-300元，体温计30-80元）。4）环境设备（香薰机100-500元，空气净化器500-3000元，净水器1000-5000元）。按类别颜色编码，显示星级评级，现代信息图表设计，中文文本，柔和背景，专业健康杂志插图风格
+
+---
+
+## 图片4：购买建议与避坑指南
+**提示词：**
+Visual guide for wellness device purchasing decisions. Top section: Three recommendation tiers with color coding - Must Buy (green checkmarks: yoga mat, scale, BP monitor, thermometer, water purifier), Recommended (blue checkmarks: foot bath, massage gun, bands, rope, cushion), Caution (orange warning signs: massager devices). Middle section: Configuration suggestions for different households with total investment ranges - Single person (300-500元), Couple (1500-2500元), Family with kids (2500-4000元), Multi-generation (4000-8000元). Bottom section: 7 pitfall avoidance tips illustrated with simple icons (Don't follow trends blindly, Don't buy too expensive, Don't buy too many, Check usage frequency, Read reviews, Check warranty, Consider consumable costs). Clean infographic style, Chinese labels, visual hierarchy, educational illustration, pastel color palette, professional buying guide design
+
+**中文提示词：**
+养生器械购买决策的视觉指南。顶部：三个推荐层次用颜色编码 - 必买（绿色对勾：瑜伽垫、秤、血压计、体温计、净水器），推荐（蓝色对勾：泡脚桶、筋膜枪、弹力带、跳绳、坐垫），谨慎（橙色警告标志：按摩仪）。中间：不同家庭的配置建议和总投资范围 - 单身（300-500元），夫妻（1500-2500元），有娃家庭（2500-4000元），三代同堂（4000-8000元）。底部：7个避坑建议用简单图标说明（不盲目跟风、不买太贵、不买太多、检查使用频率、看评价、看保修、考虑耗材成本）。干净信息图表风格，中文标签，视觉层级，教育插图，柔和色调，专业购买指南设计

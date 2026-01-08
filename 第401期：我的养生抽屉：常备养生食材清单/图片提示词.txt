@@ -1,0 +1,35 @@
+# 第401期：我的养生抽屉 - AI图片生成提示词
+
+## 图片1：封面图
+**提示词：**
+A beautifully organized wellness drawer from top view, wooden drawer with 5 compartments, each containing different health and wellness items neatly arranged. Layer 1: first aid essentials (essential oil, cooling balm). Layer 2: daily supplements (goji berry juice packets, dried red dates, tangerine peel, rose tea). Layer 3: relaxation items (steam eye masks, foot soak packs, essential oils, bath bomb). Layer 4: health tracking tools (wellness journal, thermometer, blood sugar monitor). Layer 5: nutritional supplements (vitamin D, B-complex, fish oil, probiotics, collagen). Warm, soft lighting, pastel color palette, minimalist aesthetic, high-end lifestyle magazine style, clear labels on each compartment, clean background, 4K quality, product photography style
+
+**中文提示词：**
+一个整齐美观的养生抽屉俯视图，木质抽屉分成5个格子，每个格子整齐摆放不同的健康养生物品。第一层：急救用品（风油精、清凉油）。第二层：日常补剂（枸杞原浆、红枣干、陈皮、玫瑰花茶）。第三层：放松用品（蒸汽眼罩、泡脚包、精油、泡澡球）。第四层：健康记录工具（健康手账、体温计、血糖仪）。第五层：营养补充剂（维生素D、B族维生素、鱼油、益生菌、胶原蛋白）。温暖柔和的灯光，柔和的色调，极简美学，高端生活方式杂志风格，每个格子有清晰标签，干净背景，4K质量，产品摄影风格
+
+---
+
+## 图片2：抽屉分层详情
+**提示词：**
+Detailed close-up shots of a 5-layer wellness drawer, each layer clearly visible with items. Layer 1 (top): First aid items in small containers, labeled. Layer 2: Glass jars of dried fruits and herbs, amber colored supplement bottles. Layer 3: White packaging for relaxation items, pastel colors. Layer 4: A wellness journal open showing tracking charts, medical devices arranged neatly. Layer 5 (bottom): Various vitamin and supplement bottles in white and pastel colors, organized by size. Each layer with a small label tag. Bright natural lighting, depth of field focusing on each layer, clean white background, minimalist Japanese organizational style, high resolution, professional product photography
+
+**中文提示词：**
+五层养生抽屉的详细特写镜头，每一层都清晰可见物品。第一层（顶层）：小容器里的急救用品，有标签。第二层：干果和草药的玻璃罐，琥珀色的营养补充剂瓶子。第三层：放松用品的白色包装，柔和色调。第四层：打开的健康手账显示追踪图表，医疗设备整齐摆放。第五层（底层）：各种维生素和补充剂瓶子，白色和柔和色调，按大小排列。每一层都有小标签。明亮的自然光，景深聚焦每一层，干净白色背景，极简日式收纳风格，高分辨率，专业产品摄影
+
+---
+
+## 图片3：使用场景展示
+**提示词：**
+Lifestyle collage showing 4 scenes of using wellness drawer items: Scene 1: Young woman applying steam eye mask while reading in bed, cozy bedroom setting. Scene 2: Woman enjoying foot soak with herbs, relaxing on sofa with book. Scene 3: Morning routine, woman taking supplements with warm water, sunny kitchen. Scene 4: Woman tracking health data in wellness journal, desk setup with tea. Soft warm lighting throughout, pastel color palette, Instagram lifestyle aesthetic, authentic moments, Chinese wellness culture elements, modern minimalist interior, natural light, candid shots, 4K quality
+
+**中文提示词：**
+生活方式拼贴画展示4个使用养生抽屉物品的场景：场景1：年轻女性在床上阅读时敷蒸汽眼罩，温馨的卧室环境。场景2：女性在沙发上享受草药泡脚，拿着书放松。场景3：早晨例行程序，女性用温水服用补充剂，阳光明媚的厨房。场景4：女性在健康手账中记录健康数据，书桌上有茶。整体柔和温暖的灯光，柔和色调，Instagram生活方式美学，真实时刻，中式养生文化元素，现代极简室内设计，自然光，抓拍风格，4K质量
+
+---
+
+## 图片4：价格与推荐组合图表
+**提示词：**
+Infographic style image showing wellness drawer investment guide. Top section: Three tiered investment levels - Entry Level (200-300 RMB, 10 items), Standard Level (500-800 RMB, 15 items), Complete Level (1000-1500 RMB, 20 items). Middle section: Four recommended combination cards for different users - Office Workers (goji berry, eye mask, foot soak), New Moms (vitamin D, B-complex, probiotics, red dates), Night Owls (liver support, eye mask, foot soak, melatonin), Elderly (fish oil, calcium, BP monitor, blood sugar monitor). Bottom section: Simple icons showing organizing principles (categorization, regular use, expiration check). Clean pastel background, modern infographic style, Chinese text labels, minimalist design, high contrast for readability, professional health magazine illustration style
+
+**中文提示词：**
+信息图表风格展示养生抽屉投资指南。顶部：三个投资级别 - 入门版（200-300元，10件），标准版（500-800元，15件），完整版（1000-1500元，20件）。中间：四个推荐组合卡片针对不同用户 - 上班族（枸杞、眼罩、泡脚包），宝妈（维生素D、B族、益生菌、红枣），熬夜党（护肝片、眼罩、泡脚包、褪黑素），中老年（鱼油、钙片、血压计、血糖仪）。底部：简单图标展示整理原则（分类、定期使用、保质期检查）。干净的柔和背景，现代信息图表风格，中文标签，极简设计，高对比度可读性，专业健康杂志插图风格

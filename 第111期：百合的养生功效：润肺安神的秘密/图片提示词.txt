@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，新鲜的百合花和食用百合瓣，百合花瓣洁白，食用百合瓣层层叠叠，柔和的自然光，白色背景，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, fresh lily flowers and edible lily bulbs, white lily petals, layered edible lily bulb scales, soft natural light, white background, food photography style, 4K quality
+
+图片2：百合莲子汤
+中文提示词：精致的百合莲子汤，白色瓷碗，百合片洁白，莲子饱满，汤汁清亮，顶部撒少许枸杞，勺子舀起展示食材，暖色调，食物特写
+
+英文提示词：Exquisite lily bulb and lotus seed soup, white porcelain bowl, white lily bulb slices, plump lotus seeds, clear soup, sprinkled with a few goji berries on top, spoon lifting showing ingredients, warm tones, food close-up
+
+图片3：西芹百合
+中文提示词：清爽的西芹百合炒菜，白色盘子，西芹段翠绿，百合片洁白，腰果金黄点缀，色彩对比鲜明，餐厅级摆盘，清新色调
+
+英文提示词：Refreshingly stir-fried celery with lily bulbs, white plate, green celery segments, white lily bulb slices, golden cashews as garnish, strong color contrast, restaurant-grade plating, fresh tones
+
+图片4：5种百合吃法拼图
+中文提示词：信息图设计，5个圆形区域展示百合的5种吃法，左上百合莲子汤（碗图标），右上西芹百合（炒锅图标），中间百合银耳汤（银耳图标），左下百合绿豆汤（绿豆图标），右下百合粥（粥碗图标），白色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat lily bulbs, top-left lily lotus soup (bowl icon), top-right celery lily stir-fry (stir-fry pan icon), center lily tremella soup (tremella icon), bottom-left lily mung bean soup (mung bean icon), bottom-right lily porridge (porridge bowl icon), white color scheme, flat design style

@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，新鲜的芹菜，茎秆翠绿挺拔，叶片鲜绿，白色背景，柔和光线，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, fresh celery, bright green upright stalks, fresh green leaves, white background, soft light, food photography style, 4K quality
+
+图片2：芹菜炒香干
+中文提示词：诱人的芹菜炒香干，白色盘子，芹菜段翠绿，香干条褐色，色彩对比鲜明，有些许蒜末点缀，餐厅级摆盘
+
+英文提示词：Appetizing celery stir-fried with dried tofu, white plate, bright green celery segments, brown dried tofu strips, strong color contrast, some garlic as garnish, restaurant-grade plating
+
+图片3：芹菜炒肉丝
+中文提示词：精致的芹菜炒肉丝，白色盘子，芹菜段翠绿，肉丝粉红色，色彩对比鲜明，有些许蒜末点缀，餐厅级摆盘
+
+英文提示词：Exquisite celery stir-fried with shredded pork, white plate, bright green celery segments, pink shredded pork, strong color contrast, some garlic as garnish, restaurant-grade plating
+
+图片4：5种芹菜吃法拼图
+中文提示词：信息图设计，5个圆形区域展示芹菜的5种吃法，左上芹菜炒香干（炒锅图标），右上芹菜炒肉丝（肉块图标），中间凉拌芹菜（沙拉图标），左下芹菜汁（杯子图标），右下芹菜炒百合（百合花图标），绿色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat celery, top-left celery with dried tofu (stir-fry pan icon), top-right celery with shredded pork (meat chunk icon), center cold celery (salad icon), bottom-left celery juice (cup icon), bottom-right celery with lily bulb (lily flower icon), green color scheme, flat design style

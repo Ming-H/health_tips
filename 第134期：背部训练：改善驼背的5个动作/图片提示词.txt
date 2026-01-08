@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性做超人式动作，俯卧在瑜伽垫上，双臂和双腿同时抬起，展示背部肌肉线条，充满力量感，专业健身摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing superman exercise, lying on yoga mat, arms and legs lifting simultaneously, showing back muscle lines, full of strength, professional fitness photography, 4K quality
+
+图片2：超人式动作
+中文提示词：女性做标准超人式，俯卧在瑜伽垫上，双臂向前伸直，同时抬起双臂和双腿，背部肌肉紧致，动作标准
+
+英文提示词：Woman doing standard superman exercise, lying on yoga mat, arms stretching forward, lifting arms and legs simultaneously, tight back muscles, standard movement
+
+图片3：哑铃划船
+中文提示词：女性做哑铃划船，单手单膝支撑在椅子上，另一手持哑铃，用背部力量将哑铃拉向身体，展示背部肌肉发力
+
+英文提示词：Woman doing dumbbell rows, one hand and knee supported on chair, other hand holding dumbbell, pulling dumbbell toward body with back strength, showing back muscle engagement
+
+图片4：5个背部动作图解
+中文提示词：信息图设计，展示5个背部训练动作，每个动作有简单的图示和说明，动作1超人式（超人图标），动作2哑铃划船（划船图标），动作3面拉（拉力图标），动作4墙壁天使（天使图标），动作5猫牛式（猫牛图标），蓝色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 back training movements, each movement with simple illustration and description, movement 1 superman (superman icon), movement 2 dumbbell rows (rowing icon), movement 3 face pulls (pull icon), movement 4 wall angels (angel icon), movement 5 cat-cow (cat-cow icon), blue color scheme, flat design style

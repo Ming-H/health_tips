@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，几个完整的核桃和去壳的核桃仁，核桃仁表面有纹理，浅黄色泽，自然光照射，木质背景，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, several whole walnuts and shelled walnut kernels, kernels with textured surface, light yellow color, natural light, wood background, food photography style, 4K quality
+
+图片2：核桃黑芝麻露
+中文提示词：精致的核桃黑芝麻露，透明玻璃杯，深棕色液体，表面撒少许核桃碎，杯口有泡沫，旁边放着核桃和黑芝麻原料，深色背景，温馨氛围
+
+英文提示词：Exquisite walnut and black sesame milk, transparent glass cup, dark brown liquid, sprinkled with some crushed walnuts on surface, foam at cup rim, raw walnuts and black sesame beside, dark background, cozy atmosphere
+
+图片3：蜂蜜核桃仁
+中文提示词：诱人的蜂蜜核桃仁，白色盘子，核桃仁裹着蜂蜜，表面有光泽，撒少许芝麻，侧光照射展示质感，暖色调，美食特写
+
+英文提示词：Appetizing honey walnuts, white plate, walnut kernels coated with honey, glossy surface, sprinkled with some sesame seeds, side lighting showing texture, warm tones, gourmet close-up
+
+图片4：核桃养生搭配图
+中文提示词：信息图设计，展示核桃的5种黄金搭配，简洁图标风格，左上核桃黑芝麻（大脑图标），右上核桃红枣（爱心图标），中间核桃牛奶（骨头图标），左下核桃燕麦（麦穗图标），右下核桃蜂蜜（蜂蜜罐图标），温暖配色，扁平化设计
+
+英文提示词：Infographic design, showing 5 golden combinations of walnuts, simple icon style, top-left walnut with black sesame (brain icon), top-right walnut with red dates (heart icon), center walnut with milk (bone icon), bottom-left walnut with oatmeal (wheat ear icon), bottom-right walnut with honey (honey jar icon), warm color scheme, flat design

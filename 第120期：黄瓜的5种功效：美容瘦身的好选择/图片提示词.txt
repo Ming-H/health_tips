@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，新鲜的黄瓜，翠绿色表皮，有些许小刺，顶部有黄花，白色背景，柔和光线，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, fresh cucumbers, bright green skin with small bumps, some with yellow flowers, white background, soft light, food photography style, 4K quality
+
+图片2：拍黄瓜
+中文提示词：诱人的拍黄瓜，白色盘子，黄瓜块翠绿，蒜末点缀，有些许汁液，侧光照射，展示质感，餐厅级摆盘
+
+英文提示词：Appetizing smashed cucumber, white plate, bright green cucumber chunks, garlic chips, some juice, side lighting showing texture, restaurant-grade plating
+
+图片3：黄瓜炒蛋
+中文提示词：精致的黄瓜炒蛋，白色盘子，黄瓜片翠绿，鸡蛋金黄色，葱花绿色点缀，色彩对比鲜明，餐厅级摆盘
+
+英文提示词：Exquisite cucumber scrambled eggs, white plate, bright green cucumber slices, golden yellow eggs, green onion garnish, strong color contrast, restaurant-grade plating
+
+图片4：5种黄瓜吃法拼图
+中文提示词：信息图设计，5个圆形区域展示黄瓜的5种吃法，左上拍黄瓜（盘子图标），右上黄瓜炒蛋（炒锅图标），中间凉拌黄瓜丝（沙拉图标），左下黄瓜汁（杯子图标），右下腌黄瓜（罐子图标），绿色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat cucumbers, top-left smashed cucumber (plate icon), top-right cucumber scrambled eggs (stir-fry pan icon), center cold cucumber strips (salad icon), bottom-left cucumber juice (cup icon), bottom-right pickled cucumber (jar icon), green color scheme, flat design style

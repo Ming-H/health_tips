@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性在户外跑步，穿着运动服，充满活力和动力，阳光透过树叶照射，专业运动摄影，4K画质
+
+英文提示词：High-resolution photography, woman running outdoors, wearing workout clothes, full of energy and motivation, sunlight through trees, professional sports photography, 4K quality
+
+图片2：正确跑步姿势
+中文提示词：女性展示正确的跑步姿势，上身挺直微微前倾，手臂自然摆动，前脚掌着地，动作标准流畅
+
+英文提示词：Woman showing correct running form, upper body straight slightly leaning forward, arms naturally swinging, landing on forefoot, standard and smooth movement
+
+图片3：跑前热身
+中文提示词：女性在跑前做热身运动，快走、手臂绕环、高抬腿，动态热身动作，充满活力
+
+英文提示词：Woman doing warm-up exercises before running, brisk walking, arm circles, high knees, dynamic warm-up movements, full of energy
+
+图片4：5个跑步技巧图解
+中文提示词：信息图设计，展示5个跑步入门技巧，每个技巧有简单的图示和说明，技巧1正确姿势（跑姿图标），技巧2呼吸节奏（呼吸图标），技巧3循序渐进（阶梯图标），技巧4热身拉伸（拉伸图标），技巧5装备选择（鞋子图标），绿色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 running beginner tips, each tip with simple illustration and description, tip 1 correct form (running form icon), tip 2 breathing rhythm (breath icon), tip 3 gradual progression (stairs icon), tip 4 warm-up stretch (stretch icon), tip 5 gear selection (shoe icon), green color scheme, flat design style

@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性做标准深蹲，穿着运动leggings，展示完美的臀部线条和腿部线条，充满力量感，侧面角度展示标准姿势，专业健身摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing standard squats, wearing workout leggings, showing perfect glute and leg lines, full of strength, side angle showing standard form, professional fitness photography, 4K quality
+
+图片2：标准深蹲
+中文提示词：女性做标准深蹲，双脚与肩同宽，臀部向后坐，下蹲至大腿与地面平行，背部挺直，侧面角度展示完美姿势
+
+英文提示词：Woman doing standard squats, feet shoulder-width apart, glutes back, squatting until thighs parallel to ground, back straight, side angle showing perfect form
+
+图片3：宽距深蹲
+中文提示词：女性做宽距深蹲，双脚宽于肩，脚尖向外45度，臀部向后坐下蹲，展示臀大肌和内收肌发力
+
+英文提示词：Woman doing wide-stance squats, feet wider than shoulders, toes turned out 45 degrees, glutes back squatting, showing glute and adductor engagement
+
+图片4：5个深蹲变式图解
+中文提示词：信息图设计，展示5个深蹲变式，每个变式有简单的图示和说明，变式1标准深蹲（深蹲图标），变式2宽距深蹲（宽蹲图标），变式3深蹲跳（蹲跳图标），变式4单腿深蹲（单腿图标），变式5深蹲暂停（暂停图标），紫红色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 squat variations, each variation with simple illustration and description, variation 1 standard squat (squat icon), variation 2 wide-stance squat (wide squat icon), variation 3 squat jumps (squat jump icon), variation 4 single leg squat (single leg icon), variation 5 squat pause (pause icon), purplish-red color scheme, flat design style

@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性在家中客厅做运动，穿着运动服，周围有瑜伽垫、哑铃、弹力带等健身装备，充满活力和健康感，明亮的自然光，专业健身摄影，4K画质
+
+英文提示词：High-resolution photography, woman working out in living room, wearing workout clothes, surrounded by yoga mat, dumbbells, resistance bands and other fitness equipment, full of energy and health, bright natural light, professional fitness photography, 4K quality
+
+图片2：居家健身装备
+中文提示词：展示居家健身必备装备，瑜伽垫、哑铃、弹力带、瑜伽砖、跳绳等，整齐排列，木质背景，自然光线，产品摄影风格
+
+英文提示词：Showing home fitness essentials, yoga mat, dumbbells, resistance bands, yoga blocks, jump rope, etc., neatly arranged, wood background, natural light, product photography style
+
+图片3：健身动作组合
+中文提示词：女性展示多种居家健身动作，深蹲、平板支撑、拉伸等，动作流畅优美，充满力量感，专业健身摄影
+
+英文提示词：Woman showing various home workout movements, squats, planks, stretches, etc., graceful and powerful movements, professional fitness photography
+
+图片4：50期内容总结图
+中文提示词：信息图设计，展示50期居家健身内容分类，时间段运动、燃脂塑形、核心训练、部位训练、运动类型等，每个分类有代表性图标，清晰分类，扁平化设计风格，温暖色调
+
+英文提示词：Infographic design, showing 50 issues of home fitness content classification, time-based exercises, fat burning and shaping, core training, body part training, exercise types, etc., each category with representative icons, clear classification, flat design style, warm color scheme

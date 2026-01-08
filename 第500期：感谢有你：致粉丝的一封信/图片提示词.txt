@@ -1,0 +1,35 @@
+# 第500期：500期特别策划 - AI图片生成提示词
+
+## 图片1：封面图 - 500期庆祝海报
+**提示词：**
+Grand celebration poster design for 500th episode milestone. Center large golden number "500" with elegant typography, surrounded by celebration elements (confetti, sparkles, stars). Top heading "500期特别策划" (500th Episode Special Planning) in modern Chinese calligraphy style. Subtitle "感谢有你，我的养生IP成长之路" (Thank You, My Wellness IP Growth Journey). Bottom section showing key achievements in elegant badges: "10万+粉丝" (100K+ Followers), "500万+点赞" (5M+ Likes), "50+品牌合作" (50+ Brand Partnerships), "5000+课程学员" (5000+ Course Students). Color scheme: warm gradient background (gold to soft pink to lavender), premium celebratory aesthetic, Chinese wellness influencer brand style, professional milestone design, inspiring and grateful atmosphere, 4K quality, suitable for major announcement
+
+**中文提示词：**
+500期重要里程碑的盛大庆祝海报设计。中央大号金色数字"500"，优雅字体，环绕庆祝元素（彩纸、闪光、星星）。顶部标题"500期特别策划"，现代中式书法风格。副标题"感谢有你，我的养生IP成长之路"。底部展示关键成就的优雅徽章："10万+粉丝"、"500万+点赞"、"50+品牌合作"、"5000+课程学员"。配色方案：温暖渐变背景（金色到柔和粉色到薰衣草色），高级庆祝美学，中式养生达人品牌风格，专业里程碑设计，激励和感恩氛围，4K质量，适合重大公告
+
+---
+
+## 图片2：500期成长数据可视化
+**提示词：**
+Comprehensive data visualization dashboard showing 500-episode journey. Section 1 "粉丝增长曲线" (Follower Growth Curve): Line chart showing growth from 0 to 100K+ across 5 stages (启蒙期 0-5K, 建立期 5K-20K, 深化期 20K-50K, 生活期 50K-80K, IP期 80K-100K). Section 2 "内容统计" (Content Statistics): Infographic showing 500 notes, 1.5M words, 2000+ images, 100+ videos, 50+ live streams. Section 3 "互动数据" (Engagement Data): Circular progress indicators for 5M+ likes, 3M+ favorites, 1M+ comments, 500K+ shares. Section 4 "商业成就" (Business Achievements): Bar charts for 50+ brand collaborations, 200+ products promoted, 5000+ course sales, 1000+ consulting hours. Modern dashboard UI style, pastel color palette, clean data visualization, Chinese labels, professional analytics design, inspiring growth story, 4K quality
+
+**中文提示词：**
+500期旅程的综合数据可视化仪表板。第1部分"粉丝增长曲线"：折线图展示5个阶段的增长（启蒙期0-5K，建立期5K-20K，深化期20K-50K，生活期50K-80K，IP期80K-100K）。第2部分"内容统计"：信息图显示500篇笔记、150万字、2000+图片、100+视频、50+直播。第3部分"互动数据"：圆形进度指示器显示500万+点赞、300万+收藏、100万+评论、50万+分享。第4部分"商业成就"：柱状图显示50+品牌合作、200+推广产品、5000+课程销售、1000+咨询时长。现代仪表板UI风格，柔和色调，清晰数据可视化，中文标签，专业分析设计，激励性成长故事，4K质量
+
+---
+
+## 图片3：500期10大感动瞬间
+**提示词：**
+Emotional collage showcasing 10 most touching moments from 500 episodes. Arranged in flowing timeline layout. Moment 1: First 10K+ like note celebration with screenshot. Moment 2: Fan testimonial about health improvement, emotional message. Moment 3: First brand partnership announcement, professional handshake. Moment 4: 1000 course students milestone, group photo. Moment 5: 100K followers celebration, confetti moment. Moment 6: Fan appreciation letter, handwritten note. Moment 7: Community members supporting each other, warm gathering scene. Moment 8: TV show guest appearance, on set photo. Moment 9: Book publication, book cover display. Moment 10: 500th episode achievement, grand celebration. Each moment with brief Chinese description, emotional photography style, warm lighting, authentic moments, inspiring journey, Chinese wellness influencer documentation, 4K quality, storytelling visual narrative
+
+**中文提示词：**
+情感拼贴展示500期的10个最感动瞬间。流动时间轴布局排列。瞬间1：首次1万+赞笔记庆祝，截图。瞬间2：粉丝关于健康改善的见证，情感留言。瞬间3：首次品牌合作公告，专业握手。瞬间4：1000名课程学员里程碑，集体照。瞬间5：10万粉丝庆祝，彩纸时刻。瞬间6：粉丝感谢信，手写便条。瞬间7：社群成员互相支持，温暖聚会场景。瞬间8：电视节目嘉宾亮相，片场照片。瞬间9：书籍出版，书籍封面展示。瞬间10：500期成就，盛大庆祝。每个瞬间都有简短中文描述，情感摄影风格，温暖光线，真实时刻，激励旅程，中式养生达人记录，4K质量，故事性视觉叙事
+
+---
+
+## 图片4：未来规划路线图（501-1000期）
+**提示词：**
+Strategic roadmap visualization for next 500 episodes (501-1000). Five-stage development path shown as ascending mountain or staircase graphic. Stage 1 (501-600, 2025): "养生活动策划" (Wellness Events) - 30-day challenges, 100-day check-ins, seasonal camps, annual wellness conference. Stage 2 (601-700, 2026): "养生产品开发" (Product Development) - Wellness APP, tools, product lines, service upgrades. Stage 3 (701-800, 2027): "养生教育拓展" (Education Expansion) - Offline courses, trainer training, book publishing, video tutorials. Stage 4 (801-900, 2028): "养生品牌深化" (Brand Deepening) - Brand building, IP matrix, platform development, ecosystem. Stage 5 (901-1000, 2029): "养生使命达成" (Mission Achievement) - Impact 1M people, build community, promote culture, social value. Each stage with milestone markers, achievement icons, timeline indicators. Modern roadmap design, inspiring upward trajectory, pastel gradient colors, Chinese strategic planning style, professional vision visualization, 4K quality
+
+**中文提示词：**
+下一个500期（501-1000）的战略路线图可视化。五个发展阶段展示为上升山脉或阶梯图形。第1阶段（501-600，2025）："养生活动策划" - 30天挑战、100天打卡、季度营、年度养生大会。第2阶段（601-700，2026）："养生产品开发" - 养生APP、工具、产品线、服务升级。第3阶段（701-800，2027）："养生教育拓展" - 线下课程、讲师培训、书籍出版、视频教程。第4阶段（801-900，2028）："养生品牌深化" - 品牌建设、IP矩阵、平台开发、生态系统。第5阶段（901-1000，2029）："养生使命达成" - 影响100万人、建立社区、推广文化、社会价值。每个阶段都有里程碑标记、成就图标、时间指示器。现代路线图设计，激励性上升轨迹，柔和渐变色彩，中文战略规划风格，专业愿景可视化，4K质量

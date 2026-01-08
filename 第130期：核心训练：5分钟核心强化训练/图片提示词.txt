@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性做平板支撑，穿着运动服，在瑜伽垫上，身体线条流畅，腹部肌肉紧致，充满力量感，侧面角度展示标准姿势，专业健身摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing plank, wearing workout clothes, on yoga mat, smooth body lines, tight abdominal muscles, full of strength, side angle showing standard form, professional fitness photography, 4K quality
+
+图片2：平板支撑
+中文提示词：女性做标准平板支撑，双肘撑地，身体成一条直线，核心收紧，侧面角度展示完美姿势，穿着运动服，瑜伽垫上
+
+英文提示词：Woman doing standard plank, elbows on ground, body in straight line, core engaged, side angle showing perfect form, wearing workout clothes, on yoga mat
+
+图片3：俄罗斯转体
+中文提示词：女性做俄罗斯转体，坐姿，身体稍后倾，双手握拳左右转动，腹部肌肉紧致，动作标准，充满力量感
+
+英文提示词：Woman doing Russian twists, sitting position, body slightly leaning back, fists clenching turning left and right, tight abdominal muscles, standard movement, full of strength
+
+图片4：5个核心动作图解
+中文提示词：信息图设计，展示5个核心训练动作，每个动作有简单的图示和说明，动作1平板支撑（支撑图标），动作2卷腹（卷腹图标），动作3仰卧抬腿（抬腿图标），动作4俄罗斯转体（转动图标），动作5登山跑（跑步图标），橙色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 core training movements, each movement with simple illustration and description, movement 1 plank (support icon), movement 2 crunches (crunch icon), movement 3 leg raises (leg raise icon), movement 4 Russian twists (twist icon), movement 5 mountain climbers (running icon), orange color scheme, flat design style

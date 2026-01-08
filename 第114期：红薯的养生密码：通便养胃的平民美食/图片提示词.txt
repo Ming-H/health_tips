@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，特写镜头，完整的红薯和切开的红薯，红薯皮呈紫红色，红薯肉呈橙黄色，木质背景，自然光照射，食物摄影风格，4K画质
+
+英文提示词：High-resolution photography, close-up shot, whole sweet potatoes and cut sweet potatoes, purple-red skin, orange-yellow flesh, wood background, natural light, food photography style, 4K quality
+
+图片2：蒸红薯
+中文提示词：诱人的蒸红薯，白色盘子，红薯去皮后呈橙黄色，热气腾腾，有些许糖分析出，侧光照射，展示质感，暖色调，美食特写
+
+英文提示词：Appetizing steamed sweet potatoes, white plate, peeled sweet potatoes orange-yellow, steaming, some sugar oozing out, side lighting showing texture, warm tones, gourmet close-up
+
+图片3：红薯粥
+中文提示词：精致的红薯粥，白色瓷碗，粥品浓稠，红薯块软糯，有些许红薯融在粥中，暖色调，勺子舀起展示质地，温馨氛围
+
+英文提示词：Exquisite sweet potato porridge, white porcelain bowl, thick porridge, soft sweet potato chunks, some sweet potato melted in porridge, warm tones, spoon lifting showing texture, cozy atmosphere
+
+图片4：5种红薯吃法拼图
+中文提示词：信息图设计，5个圆形区域展示红薯的5种吃法，左上蒸红薯（蒸笼图标），右上红薯粥（粥碗图标），中间红薯银耳汤（汤碗图标），左下烤红薯（烤炉图标），右下红薯叶子（叶子图标），橙黄色配色，扁平化设计风格
+
+英文提示词：Infographic design, 5 circular areas showing 5 ways to eat sweet potatoes, top-left steamed sweet potato (steamer icon), top-right sweet potato porridge (porridge bowl icon), center sweet potato tremella soup (soup bowl icon), bottom-left roasted sweet potato (roaster icon), bottom-right sweet potato leaves (leaf icon), orange-yellow color scheme, flat design style

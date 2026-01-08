@@ -1,0 +1,19 @@
+图片1：封面图
+中文提示词：高清摄影，女性做俯卧撑动作，穿着运动服，在瑜伽垫上，展示胸部和手臂肌肉线条，充满力量感，专业健身摄影，4K画质
+
+英文提示词：High-resolution photography, woman doing push-ups, wearing workout clothes, on yoga mat, showing chest and arm muscle lines, full of strength, professional fitness photography, 4K quality
+
+图片2：俯卧撑动作
+中文提示词：女性做标准俯卧撑，双手撑地略宽于肩，身体成一条直线，屈肘下蹲，胸部接近地面，展示胸部肌肉发力
+
+英文提示词：Woman doing standard push-ups, hands on ground slightly wider than shoulders, body in straight line, bending elbows, chest close to ground, showing chest muscle engagement
+
+图片3：哑铃飞鸟
+中文提示词：女性做哑铃飞鸟，仰卧在瑜伽垫上，双手各持哑铃，双臂向两侧打开，展示胸部肌肉拉伸和发力
+
+英文提示词：Woman doing dumbbell flyes, lying on yoga mat, holding dumbbells in both hands, arms opening to sides, showing chest muscle stretch and engagement
+
+图片4：5个胸部动作图解
+中文提示词：信息图设计，展示5个胸部训练动作，每个动作有简单的图示和说明，动作1俯卧撑（俯卧撑图标），动作2哑铃卧推（推举图标），动作3哑铃飞鸟（飞鸟图标），动作4地板卧推（卧推图标），动作5摸肩俯卧撑（摸肩图标），玫红色配色，扁平化设计风格
+
+英文提示词：Infographic design, showing 5 chest training movements, each movement with simple illustration and description, movement 1 push-ups (push-up icon), movement 2 dumbbell bench press (press icon), movement 3 dumbbell flyes (fly icon), movement 4 floor press (press icon), movement 5 shoulder tap push-ups (shoulder tap icon), rose red color scheme, flat design style

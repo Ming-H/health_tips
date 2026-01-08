@@ -1,0 +1,35 @@
+# 第470期：养生500问 - AI图片生成提示词
+
+## 图片1：封面图 - 500问知识体系全景
+**提示词：**
+Comprehensive mind map visualization showing 500 wellness Q&A organized into 10 major knowledge domains. Central hub "养生500问" (500 Wellness Questions) with 10 radiating branches: 1) 运动养生 (Exercise Wellness) - 50 Qs, icon of person in yoga pose. 2) 饮食养生 (Diet Wellness) - 100 Qs, icon of healthy food plate. 3) 睡眠养生 (Sleep Wellness) - 80 Qs, icon of person sleeping peacefully. 4) 中医养生 (TCM Wellness) - 100 Qs, icon of yin-yang symbol. 5) 补剂养生 (Supplements) - 70 Qs, icon of vitamin bottles. 6) 女性养生 (Women's Wellness) - 50 Qs, icon of female figure. 7) 老人儿童 (Elderly & Children) - 50 Qs, icon of family. 8) 季节养生 (Seasonal Wellness) - 50 Qs, icon of four seasons tree. 9) 职场养生 (Workplace Wellness) - 50 Qs, icon of office worker. 10) 美容养生 (Beauty Wellness) - 50 Qs, icon of glowing face. Each branch color-coded with question count badge. Clean modern mind map design, pastel gradient background, Chinese labels, comprehensive knowledge system visualization, 4K quality
+
+**中文提示词：**
+500个养生问答回合的知识体系的综合思维导图可视化，组织成10个主要知识领域。中心枢纽"养生500问"，10个辐射分支：1）运动养生（50问，瑜伽姿势人物图标）。2）饮食养生（100问，健康餐盘图标）。3）睡眠养生（80问，安睡人物图标）。4）中医养生（100问，阴阳符号图标）。5）补剂养生（70问，维生素瓶图标）。6）女性养生（50问，女性形象图标）。7）老人儿童（50问，家庭图标）。8）季节养生（50问，四季树图标）。9）职场养生（50问，上班族图标）。10）美容养生（50问，发光脸庞图标）。每个分支颜色编码带问题数量徽章。现代思维导图设计，柔和渐变背景，中文标签，综合知识系统可视化，4K质量
+
+---
+
+## 图片2：高频问题TOP50精选
+**提示词：**
+Visual compilation of top 50 most frequently asked wellness questions arranged in clean grid layout. Questions displayed as numbered cards with category icons and brief answers. Sample questions: 每天运动多久? 每天30-60分钟, 每天喝多少水? 1500-2000ml, 几点睡觉? 22:00-23:00, 失眠怎么办? 泡脚冥想规律作息, 9种体质? 气虚阳虚阴虚痰湿热等, 鱼油什么时候吃? 随餐服用, 老人血压多少? 90-140/60-90, 孩子每天睡多久? 新生儿14-17小时, 春天怎么养生? 养肝舒畅心情, 久坐怎么办? 每50分钟活动. Color-coded by category: exercise (blue), diet (green), sleep (purple), TCM (red), supplements (orange), women (pink), elderly/children (yellow), seasonal (teal), workplace (brown), beauty (rose). Modern infographic card design, Chinese Q&A format, clear visual hierarchy, 4K quality
+
+**中文提示词：**
+50个最常问养生问题的可视化汇编，干净网格布局排列。问题显示为编号卡片，带类别图标和简短答案。示例问题：每天运动多久？每天30-60分钟，每天喝多少水？1500-2000ml，几点睡觉？22:00-23:00，失眠怎么办？泡脚冥想规律作息，9种体质？气虚阳虚阴虚痰湿热等，鱼油什么时候吃？随餐服用，老人血压多少？90-140/60-90，孩子每天睡多久？新生儿14-17小时，春天怎么养生？养肝舒畅心情，久坐怎么办？每50分钟活动。按类别颜色编码：运动（蓝）、饮食（绿）、睡眠（紫）、中医（红）、补剂（橙）、女性（粉）、老人儿童（黄）、季节（青）、职场（棕）、美容（玫瑰）。现代信息卡片设计，中文问答格式，清晰视觉层级，4K质量
+
+---
+
+## 图片3：快速查找索引系统
+**提示词：**
+Visual index system showing how to quickly find answers among 500 questions. Design as organized library or searchable database interface. Top section: 3 Search Methods illustrated: 1) By Topic (按主题查) - 10 category icons with question ranges, 2) By Keyword (关键词搜索) - search bar with popular keywords shown (睡眠, 减肥, 经期, 老人, 瑜伽), 3) By Scenario (按场景查) - icons for home, office, travel, season. Middle section: Question Number Navigation showing ranges (1-50 运动篇, 51-150 饮食篇, 151-230 睡眠篇, 231-330 中医篇, 331-400 补剂篇, 401-450 女性篇, 451-500 老幼篇). Bottom section: Usage Guide with 4 steps illustrated - Step 1: Identify problem, Step 2: Search related questions, Step 3: Read answers, Step 4: Consult doctor if unsure. Modern user interface design, clean information architecture, pastel colors, Chinese labels, intuitive navigation system, 4K quality
+
+**中文提示词：**
+500个问题快速查找答案的视觉索引系统。设计为有组织的图书馆或可搜索数据库界面。顶部：3种搜索方法说明 - 1）按主题查（10个类别图标带问题范围），2）关键词搜索（搜索栏显示热门关键词：睡眠、减肥、经期、老人、瑜伽），3）按场景查（家庭、办公室、旅行、季节图标）。中间：问题号码导航显示范围（1-50运动篇，51-150饮食篇，151-230睡眠篇，231-330中医篇，331-400补剂篇，401-450女性篇，451-500老幼篇）。底部：使用指南4个步骤说明 - 第1步：识别问题，第2步：搜索相关问题，第3步：阅读答案，第4步：不确定时咨询医生。现代用户界面设计，干净信息架构，柔和色彩，中文标签，直观导航系统，4K质量
+
+---
+
+## 图片4：完整知识体系架构图
+**提示词：**
+Architectural diagram showing the complete structure of 500 wellness Q&A knowledge system. Visualized as a multi-story library building or knowledge temple. Ground Floor "基础知识篇" (Foundation) covering general wellness concepts, 50 Qs. First Floor "专项养生篇" (Specialized Topics) covering exercise, diet, sleep, beauty - 200 Qs. Second Floor "中医养生篇" (TCM System) covering constitution, meridians, seasonal wellness - 100 Qs. Third Floor "人群养生篇" (Demographic-Specific) covering women, elderly, children, workplace - 150 Qs. Roof "综合应用篇" (Integrated Application) covering complete wellness systems, methodology - remaining Qs. Each floor with labeled sections, question count indicators, and visual icons representing the content type. Design style reminiscent of ancient Chinese architecture combined modern infographic aesthetics. Warm gradient colors from foundation (warm beige) to roof (soft purple), Chinese labels, comprehensive knowledge architecture, 4K quality
+
+**中文提示词：**
+500个养生问答知识系统完整结构的架构图。可视化为多层图书馆建筑或知识殿堂。底层"基础知识篇"涵盖一般养生概念，50问。一楼"专项养生篇"涵盖运动、饮食、睡眠、美容 - 200问。二楼"中医养生篇"涵盖体质、经络、季节养生 - 100问。三楼"人群养生篇"涵盖女性、老人、儿童、职场 - 150问。屋顶"综合应用篇"涵盖完整养生系统、方法论 - 其余问题。每层都有标注部分、问题数量指示器和代表内容类型的视觉图标。设计风格融合中国古代建筑和现代信息图表美学。从地基（暖米色）到屋顶（柔和紫色）的温暖渐变色，中文标签，综合知识架构，4K质量
